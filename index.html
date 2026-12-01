@@ -41,9 +41,21 @@
     </section>
 
     <section class="toolbar">
-      <div><p class="eyebrow">RADAR DE INFORMAÇÃO</p><h2>Últimas descobertas</h2></div>
+      <div><p class="eyebrow">RADAR DE INFORMAÇÃO</p><h2 id="sectionTitle">Últimas descobertas</h2></div>
       <button id="refreshBtn" class="button secondary">↻ Atualizar</button>
     </section>
+
+    <nav class="section-tabs" role="tablist" aria-label="Secções do Radar Mouçós">
+      <button class="section-tab active" role="tab" aria-selected="true" data-tab="noticias">Notícias <span id="countNoticias">0</span></button>
+      <button class="section-tab" role="tab" aria-selected="false" data-tab="eventos">Eventos <span id="countEventos">0</span></button>
+      <button class="section-tab" role="tab" aria-selected="false" data-tab="facebook">Facebook <span id="countFacebook">0</span></button>
+      <button class="section-tab" role="tab" aria-selected="false" data-tab="associacoes">Associações <span id="countAssociacoes">0</span></button>
+      <button class="section-tab" role="tab" aria-selected="false" data-tab="aldeias">Aldeias</button>
+    </nav>
+
+    <div id="tabMessage" class="tab-message" hidden></div>
+    <div id="villageGrid" class="village-grid" hidden></div>
+
     <div class="filters">
       <input id="searchInput" type="search" placeholder="Pesquisar aldeia, associação ou assunto…" aria-label="Pesquisar">
       <select id="categoryFilter" aria-label="Filtrar categoria">
@@ -52,11 +64,11 @@
       </select>
     </div>
     <div id="feed" class="feed"><div class="loading">A carregar informação…</div></div>
-    <p id="emptyState" class="empty" hidden>Ainda não foram encontradas publicações. O radar continuará a pesquisar.</p>
+    <p id="emptyState" class="empty" hidden>Ainda não foram encontradas publicações nesta secção.</p>
 
     <section class="sources">
       <div><p class="eyebrow">FONTES</p><h2>De onde vem a informação?</h2></div>
-      <p>O radar recolhe conteúdos públicos disponíveis através de feeds RSS e pesquisas indexadas. As páginas e grupos do Facebook podem ser acompanhados apenas quando o conteúdo está publicamente acessível e os mecanismos de acesso o permitem. Não acede a grupos privados nem contorna restrições.</p>
+      <p>O radar recolhe conteúdos públicos disponíveis através de feeds RSS e pesquisas indexadas. A secção Facebook só apresenta publicações identificadas diretamente como Facebook; a recolha atual não garante cobertura de todas as páginas ou grupos públicos. Não acede a grupos privados nem contorna restrições.</p>
     </section>
   </main>
   <footer><span>RADAR MOUÇÓS</span><span>Informação pública · Confirma sempre na fonte original</span></footer>
