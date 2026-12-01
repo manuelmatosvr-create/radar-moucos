@@ -1,4 +1,815 @@
 {
-  "updated_at": null,
-  "items": []
+  "updated_at": "2026-12-01T12:22:27.435762+00:00",
+  "items": [
+    {
+      "id": "d19dd84b4a1c2242",
+      "title": "Mouçós e Lamares critica Orçamento do Estado para 2027 e apoia protesto das freguesias - SAPO",
+      "summary": "Mouçós e Lamares critica Orçamento do Estado para 2027 e apoia protesto das freguesias &nbsp;&nbsp; SAPO",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUF9hVzBPWUlHZi1kbHRMaVNDZFl6ZGVKeTdodXRxelBqQVhrQVBhUW1xektfMjJ2a1M2Q0ZtcmFtV3pMXzctSmo5eDNILUVpalg3NnRWRS03WGlXUnJIN2hXOUxDdVg2OGxJVV9pT1lNNjdrNlhtd0h0WURyQVFqbjFwcjNna1ZqcURkZ0tNbVB4Rnc0SWJWMFhVV3QteERnTE5JX3E3LWFnUWZCcmlfRlQtSWVKYkxhcUF4TG85SzVZczc5MjRLZTZkSi1SZnM?oc=5",
+      "date": "2026-10-13T07:00:00+00:00",
+      "source": "SAPO",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "e635e80a9320074a",
+      "title": "Freguesias lamentam serem esquecidas no Orçamento de Estado para 2027 - Rádio Onda Livre",
+      "summary": "Freguesias lamentam serem esquecidas no Orçamento de Estado para 2027 &nbsp;&nbsp; Rádio Onda Livre",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbnUwTkh4VEZnSFFvYzdSTHh6UlNjOTJIdVpuUnBxQ0ZRTXJMRXNzTE1BRy1uWnQxWVFfZXVURFNqS2ttazRQMFZybnNCVVA3N1hYX1Y3M3BWM0xEaFNvRU9zNFJOVnhMVDVZT0c1RC1JZG9nM3Y3aXQ4Zzh5YzcyR1VVbzhmWWZuVVNBTF9WcnpiSTRTWUhDZGhQaTlpdkIwbUVHamtMSGo?oc=5",
+      "date": "2026-10-13T07:00:00+00:00",
+      "source": "Rádio Onda Livre",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "437a49aadc2d1a81",
+      "title": "Viagens na Nação Valente Episódio 34 - de 07 out 2026 - RTP",
+      "summary": "Viagens na Nação Valente Episódio 34 - de 07 out 2026 &nbsp;&nbsp; RTP",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9id1F5UncwNlNBS3dYODNldXZEcnNqOTBQcGtoWjdtSzV0Tkk4S3E5bURXZzJWbm1KT2Q0LUk1RVk3Y1NYMkVYQ2I5bEJmdl9xYnJpSVZOZHRMQkFlNFNmZw?oc=5",
+      "date": "2026-10-07T07:00:00+00:00",
+      "source": "RTP",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "5881869e3e9982f8",
+      "title": "Previsão do tempo Mouçós. 14 dias - Meteored Brasil - meteored.com.br",
+      "summary": "Previsão do tempo Mouçós. 14 dias - Meteored Brasil &nbsp;&nbsp; meteored.com.br",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4UWxVQWdtYVVaajJYT2xyZjFPV0tNMERscWY3YVdGUVp1YUZMY0NqenRMLWN5alBDVjdfRnUwcGlzRWUtVmdGaVEtNWR6aVk?oc=5",
+      "date": "2026-10-07T05:01:00+00:00",
+      "source": "meteored.com.br",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "9a16da58dfd6cc66",
+      "title": "Incêndio em Mouçós e Lamares mobilizou 50 operacionais - SAPO",
+      "summary": "Incêndio em Mouçós e Lamares mobilizou 50 operacionais &nbsp;&nbsp; SAPO",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeklDUXNfR2VIWmt6aFZjUTNjNVBnYXFjT3diS2FnUzgxZmhVRzNYOHhDS0trNVZwR0MzOGtmUWRQQnpieW0yeVlSVHBwaUVwT0tlZ2xlT0dvb3V2VGZCdUE1NHBnTGpZTWdfU2FJNUM5MXd0Tl9GQnM4dHBnbkVfUmc0bTBNMlg5N3hmZHRCdGREV0g4aFR2ekxVcmp1ZXdWNUxCRQ?oc=5",
+      "date": "2026-09-25T07:00:00+00:00",
+      "source": "SAPO",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "c86355ad615b0b26",
+      "title": "Cem pessoas carregam andor de 23 metros que é Património Cultural de Vila Real - Diário de Trás-os-Montes",
+      "summary": "Cem pessoas carregam andor de 23 metros que é Património Cultural de Vila Real &nbsp;&nbsp; Diário de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVFFuRXd0REpONV80d1BvYW1xVUgweVVTQ2RuQmEyVFd5WE10aDFDTnFKZGhOVy1rV2p3bFpDOURjWjdtRXRQZE1NVXNWdzk2b2lHcDVCaDBlRXFDc3U2QW1jNXNPQUZPYW1WZVdhSkQyaGNEVURXSHpiUUhiVnBYNWZhUy1CakRWcG1QbGV3VFBPWDc0MWJlUmZCWW9XZ2pYQ0ktU3o0UHVyeGtIdF9jelYyMXMzVHNEak1OM3dHb2ZuZ3Vf?oc=5",
+      "date": "2026-09-09T07:00:00+00:00",
+      "source": "Diário de Trás-os-Montes",
+      "category": "Património",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "244c612702e28591",
+      "title": "Vila Real: Maior andor do mundo marca procissão da Senhora da Pena em Mouçós - Braga TV",
+      "summary": "Vila Real: Maior andor do mundo marca procissão da Senhora da Pena em Mouçós &nbsp;&nbsp; Braga TV",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdXFBTXNPUHBTTHBmMjhZUzJDYzkxODJGTjNoUlFvcVYxdElTcUg1N2x6dmdETHNWVkpwQnRjNktzOTlzNHF6cmJXek9nd1g1S1dqc29KLU4tYWhvVExjQmcwNVEzMTQxR0RZVldXVUY1ZjFLWmFJakRnbTUzVzNweGYyQmxZYXRVTXI2Nm8wTzFVdUNTSGVVeHJCcw?oc=5",
+      "date": "2026-09-08T07:00:00+00:00",
+      "source": "Braga TV",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "9cc9a260b3a9a4c7",
+      "title": "Leandro alcança recorde mundial - A Voz de Trás-os-Montes",
+      "summary": "Leandro alcança recorde mundial &nbsp;&nbsp; A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44Vm43aWd2Yk5DOEEwLVF3aVBFRFAyWUVPcEtBTjJpYTdVY2hZWGhXd1U1bTFoTGtPcGpBUGR5VkIxUHpzT05RYUlSb0ZrdjZOaHVFQzN4eG14N1o3amcyNVd4LThFZVZmNVk3b29FSTdRSGZ6?oc=5",
+      "date": "2026-08-26T07:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "dded218272df0fbe",
+      "title": "Operação Ouvidos Moucos: Administração Central da UFSC se manifesta sobre absolvições - Apufsc-Sindical",
+      "summary": "Operação Ouvidos Moucos: Administração Central da UFSC se manifesta sobre absolvições &nbsp;&nbsp; Apufsc-Sindical",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVThfQzgyYTlyWjhReXRSSGh1ZEtvZU8zUlByS0VlQ2I2OVBSampKN0FjWjMxZFY5bkx0Wjd3ejU4VmJuTng1S2xfQWgyenh2SzZ3R1I3YzAxak9jalFMSlFnVEF6Tmt3VzRJXzJZLUtIWlFrenlnNU1mY0VaS09oRkpxSS1BcGVqZ0RiNmNpYnZZREtjTnlHZVhuZldJa185TkFhZk4yZVpEQzlaazNMZUM5M0g1VHRNX1RNUVFDOA?oc=5",
+      "date": "2026-08-05T07:00:00+00:00",
+      "source": "Apufsc-Sindical",
+      "category": "Evento",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "65127ef7fbd9a701",
+      "title": "Justiça Federal absolve seis réus da Operação Ouvidos Moucos e nega crimes sobre cursos EAD na UFSC - NSC Total",
+      "summary": "Justiça Federal absolve seis réus da Operação Ouvidos Moucos e nega crimes sobre cursos EAD na UFSC &nbsp;&nbsp; NSC Total",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbDZpTXh4MGplWG10RU9hT0dBU2lDUWFxZ3U3eUotS3VKWExqQXp1cmNDU0pvaWRZN3NiRFRXVlVhOXc2U2VIY2tPX2hKN0dXUUdNX2FmYXlobVR3aXhRY0R5bXlfSzVqTkVhRTdaU0Q2LTVLWVZacjd3OEoxdFJ1MW9YZ2Q5alo1Vm1yWGxGUDhTTnpFOGFGQWdReUVWelp0djRqVjhNb2JIWGNsYkppVkNEYU94TE1ydmxacGVjZi1ZeWdKUF94aldSa2FaZ1di?oc=5",
+      "date": "2026-08-04T07:00:00+00:00",
+      "source": "NSC Total",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "43133dc546ecb5d4",
+      "title": "UFSC se manifesta sobre absolvições relacionadas à Operação ‘Ouvidos Moucos’ - Reitoria UFSC",
+      "summary": "UFSC se manifesta sobre absolvições relacionadas à Operação ‘Ouvidos Moucos’ &nbsp;&nbsp; Reitoria UFSC",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNnZvQkJQdmtXdHF4eFh3NzhjY0pQYW5IQ0tzSEZoNzlWQjh4dnpYdDlKVjBuMC1tak85WVpTOTBSNEx3bkt0czlRTXpHXy1uTy1ZcDY3VmIzUlFQMWRTWGZ0RWc3RDlKZ242OFBiWVNsVmVtV1dwLWliTGJfY1RVV2VXdFZ1S2pCYzZyeldibXNNVFl3OUJMSXFxajM2eUNjYm01UFQ3MXFscVUxaEZyYw?oc=5",
+      "date": "2026-08-04T07:00:00+00:00",
+      "source": "Reitoria UFSC",
+      "category": "Evento",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "07a208e285316947",
+      "title": "'Ouvidos moucos' ou quando o país foi dominado pelo fascismo - Consultor Jurídico",
+      "summary": "'Ouvidos moucos' ou quando o país foi dominado pelo fascismo &nbsp;&nbsp; Consultor Jurídico",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMEh5cERJUURrMnZyWnJZUHN2UG9FMkZDQXMtTW9vVlRNYWZnOVA5dVh6UER2WTVNUmlabzBHTU5tRkE5ZDdkZDNycWZJN2pkcXppNGRPMFdUbWVxaXpoc1FGUjlXbk5HbXZhTHVrRk8zVXBKQkEtaHhNRzVBbl9KTVd3QjJfaVlNRWdxb0U2NEVUTi1fNV81Rg?oc=5",
+      "date": "2026-08-03T07:00:00+00:00",
+      "source": "Consultor Jurídico",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "96543d9a26e0b333",
+      "title": "Operação Ouvidos Moucos na UFSC: justiça absolve réus - ND Mais",
+      "summary": "Operação Ouvidos Moucos na UFSC: justiça absolve réus &nbsp;&nbsp; ND Mais",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zdUNXZXRfRFd5TkV3Vjg0U05KWDJGdGVEOVQ4ZDRnOEFlQm9zMEhqY0tTYVJWZk1NUHJZbnYxU0t0a3RBWnhRYkgwUTFCNUdadUFVWTdQd09VNkN4Zk1wQmFsU2JOUXRuQnQtR3l6V2VMT05DVE5KMUF3?oc=5",
+      "date": "2026-08-03T07:00:00+00:00",
+      "source": "ND Mais",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "b723ec5d24de9431",
+      "title": "“Ouvidos Moucos”, ou quando o país foi dominado pelo fascismo, por Luís Nassif - Jornal GGN",
+      "summary": "“Ouvidos Moucos”, ou quando o país foi dominado pelo fascismo, por Luís Nassif &nbsp;&nbsp; Jornal GGN",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1BXb1BNVDdnUnpSWGZtOVRiZG9YSDhGSTJWNVh6a3hkVmhITjVDUEFZMGY3bFhEMjFNUmhFS0ZYTzE5ZXRyTjI3UWVRekpOOVRqRUxqUWhrbGg3STFyTGVsN2tfejM1c01VQ1VvbHNhZnVSZE12SGZFNUpFck55N2RvSjRRU3ZFd2c5dUROM2tjeXBGY21N?oc=5",
+      "date": "2026-08-02T07:00:00+00:00",
+      "source": "Jornal GGN",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "58c2cfeb38a37371",
+      "title": "Mouçós e Lamares distinguida no BUPi pela \"proximidade com o cidadão\" - A Voz de Trás-os-Montes",
+      "summary": "Mouçós e Lamares distinguida no BUPi pela \"proximidade com o cidadão\" &nbsp;&nbsp; A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSm1qMDRsWm9sQTNYcHFmWVlMbkFhSG5QM1R4aDR4VTlQN3c3Z2hGYmRHRzliRDR2MGFsU3ctNk4tZGNoS296LVpfRmt5QkJ6eWNYRlVQR3ltY1I3UEZGdGNHV0ZVTGZsd0RtSUR3SXhnblVUX3Z1VFBKcDVtdTJSLWtfalRZLVlBWjIxcjdhakVZNm0tWXpJV1IyRktLRTg4Zzl6TQ?oc=5",
+      "date": "2026-06-24T07:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "9285fb9b1d6a8fb6",
+      "title": "Andor da Senhora da Pena é Património Cultural Imaterial - A Voz de Trás-os-Montes",
+      "summary": "Andor da Senhora da Pena é Património Cultural Imaterial &nbsp;&nbsp; A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNanhkOEtkZlo5RGlncV80c0k3TUpldndKQkVxc2RqYnBMVlF3aTd6bGdYdFlUYUhPMXAyazFYM3FVZFY0cm9acnJ1anhOYnpSVVNDSU1US0gzbEdFVlI0RmNyOHFEcElTeGJ1aXB5QmJ4LXJvWkx1enlNaTZQU0JDT1BiY2xzanJyTWVjcFNpQTNtUThnWnc?oc=5",
+      "date": "2026-06-10T07:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Património",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "9528dc219c8ad1f3",
+      "title": "Andor gigante da Senhora da Pena de Vila Real integra Património Cultural Imaterial - Expresso",
+      "summary": "Andor gigante da Senhora da Pena de Vila Real integra Património Cultural Imaterial &nbsp;&nbsp; Expresso",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVFAxbjFJU3UwRnVhWGRoUnFhcHlGQ2dTSmRLM25EcjdjZTNBQVVrMDREZjFNZWsyWVFwZV9NczNmYzI1bjVDcXBNSDM4c0FEMjhCMlV0UmZkeHdWTW5rS2pfaUp4VVdLdDd3X2pLS1ZLQy1KdzVySjdWNlFwcEdidDNEREpMT2h0VS1wN1dvbVlVa0JiY2owLTVGc1VIMm5Va285X1Y2clRHYnVaYThSZTUwNzR0dnVVMlI0cXJwQkZBNmtGNVVTVC1rbU1LcVR6cW5R?oc=5",
+      "date": "2026-06-05T07:00:00+00:00",
+      "source": "Expresso",
+      "category": "Património",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "71e3c3adb95d4051",
+      "title": "23 metros de altura e três toneladas: andor da Senhora da Pena é Património Cultural Imaterial - SIC Notícias",
+      "summary": "23 metros de altura e três toneladas: andor da Senhora da Pena é Património Cultural Imaterial &nbsp;&nbsp; SIC Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSmJ5Sk1mX1B1UmdPUzJPdHZSbDFZTllLcGl1d3Q3Zk9BaHpTbHhOdnVGREZ0WS0yUndfclZvbEowR3UzNUdCenA4dnRlWHZwTDdWcHIzbTVTTTFWNlJVQ0dYR3hTQmwxc3ZWWkYzcDdvME9JNGVLSXRLUzltTG04bk9ZaXJ2NFdWX1YyTjhrZ056X3RXbTZBamlNWFFaSWpBRGZ1bm4zUk91b2s2b01DamdNN3QxclBRTHJlMkk0MERSTUcwREVCakVGZW5VbDU4R0xZRkJ6MDFIWjM4RVJ2Tw?oc=5",
+      "date": "2026-06-05T07:00:00+00:00",
+      "source": "SIC Notícias",
+      "category": "Património",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "860f3f8a467b05dc",
+      "title": "Andor da Senhora da Pena em Vila Real é Património Cultural Imaterial - Diário de Trás-os-Montes",
+      "summary": "Andor da Senhora da Pena em Vila Real é Património Cultural Imaterial &nbsp;&nbsp; Diário de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2gwdFFXb1JNY25HYXJDWWhiWGFRdFdLSzR2OVRfamVqTnR6UmZTUVVzQXl5Zm5lZE1KREQ3dXA4WXBXSlFUZVh3Ty1BeUYtQmFkbTg3U2JMLVdWM2tsaGpocVdkUUMybl94N2xVQ3ZRWWo0TmdzMlJQdlZWUmVvTkxYVWhGZ2hFcXdvcDRmSzROdG9iZWk2aVNLNThDNnZUeXNuZU5QUjdOV08xUDFGZnFVM2w?oc=5",
+      "date": "2026-06-02T07:00:00+00:00",
+      "source": "Diário de Trás-os-Montes",
+      "category": "Património",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "864d58b2cd132846",
+      "title": "Trás-os-Montes: Andor com mais de 20 metros e 3 toneladas já é Património Cultural Imaterial - O MINHO",
+      "summary": "Trás-os-Montes: Andor com mais de 20 metros e 3 toneladas já é Património Cultural Imaterial &nbsp;&nbsp; O MINHO",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHh3MkE1WGJ5TVk1NnlYaTFDaXBMdlM1dzVLWkVOVG91QVBfd2otZVRxbjAxQm9rbllleTIxcnNqSVdONEdlRFZSeDBWWFdhQUZvbVRndThUUmRxbldjT0lFVW4wdWU2LXAyWXV3MExBUUZRVFBCekNJeU1ZTkVXZEpwUDZFaTd5bTZycEF3VEJEcEo4bWZMQm1GWms4SHFxeWtPV0JtXzVFanpDN1NZ?oc=5",
+      "date": "2026-06-02T07:00:00+00:00",
+      "source": "O MINHO",
+      "category": "Património",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "6911725adafbcc0d",
+      "title": "Tem 23 metros de altura e pesa três toneladas: Andor da Senhora da Pena é agora Património Cultural Imaterial - Renascença",
+      "summary": "Tem 23 metros de altura e pesa três toneladas: Andor da Senhora da Pena é agora Património Cultural Imaterial &nbsp;&nbsp; Renascença",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQVU1cnVqejhseFJKaEFCa0xsbHpTYnVmWldPVG9GVVdXRF8wRk1MbzVRTXBaUUFrdURqQWJqeXBFbURCa2QzNWtELXlGd0g0Z3ZidFM0VUdQRnBrX2tYNGloZGlOTmNKY182Q2dMVDM0QURnQ1FHQXNGRHY4TmFockFERlhuNDZRS1dEZHBaUjlKRlJzV21FTkpnWHgxZERob2NOVjRnNEJUUW5ZUkE0NVN4T0RiZVlCeVJmSkExZ29MMDZYVVJxREVGU3FRa1JleTVYZ2JEU2ZWRWxuYklUNWN0ZUFTSi1ONmJ0M2ZsQdIB9AFBVV95cUxOaWdPMzQyYmtPMENEVE9Td01RTlktQ1NiN2ZJNHZaUVdvZHc0MmJQaVJqR2VxQVVEMkFDYmZ2SUZDODNYS3QwYjBia3B2N2ZoTmlOaXZEVHpsMHpWS1FKQU5ZdjVqU1ZoVVpYelVjSkNrZk9yWlkzS2RWdmFGN05NdHhsRWFqQWswZVh4QnNMQi1XU1AyYjByTTBwemF2bTRiU0ZLdklpbGxpRlJEZWJOcGRVcFRKaGctZmhZTGttN1pvRTVRenZyeV9MN0NHaVIyMWxsaUltTHhqSzUzV2xTdEpjeFZ5a29JbVFSWC1rM3JIU3pE?oc=5",
+      "date": "2026-06-02T07:00:00+00:00",
+      "source": "Renascença",
+      "category": "Património",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "b67b5a1e4183832e",
+      "title": "Aldeia evacuada em Vila Real: Proteção Civil testa capacidade de resposta a incêndios - SIC Notícias",
+      "summary": "Aldeia evacuada em Vila Real: Proteção Civil testa capacidade de resposta a incêndios &nbsp;&nbsp; SIC Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPamdaVmwtbTRiQk95UEszbVN6RTBLTER3djJoS204T0FlYUZXTFQ2RFR5cGk3dEUzdUozQ3hQS3FnQ21oRGNhT3p3RlcyQkEzYVd3cFpVajNLcTRXcmViaWp6TS03WUpqc1FBVExYRmVWYmREcThGNEtQeURTaUdPTTg3OF9Hb3F1Yzk3SlF4RWRFeThRSVROTU0taVBITUh6bGhJVzRCZjdfeHhFcV9PRUZLeXpLOGg2QXIzcTZPWUVwb09ORjFwbXVZcEc1Z2tzQXBjbWRSUEF4OUw2OS1aV3YyTmpITXN1WHdnZ3dQYWpVMy02andzMQ?oc=5",
+      "date": "2026-05-21T07:00:00+00:00",
+      "source": "SIC Notícias",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "e6e6e80c2e4c8bee",
+      "title": "Bombos mostram que é possível inovar e manter a tradição - A Voz de Trás-os-Montes",
+      "summary": "Bombos mostram que é possível inovar e manter a tradição &nbsp;&nbsp; A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUGlOUXBCQVhpcHBJVDNrRWtqcjZodkM4WldoX2cwTEwzTmN5OUpNeEh5MTNtTDgzdElyRmlDQkVyRGVLdW9PYVR3QVFaTW9WbzNsQ2xBX2xWak9DcTdheUFWMEtYWlg0dmhBbjJubGZzbVl1a19oNktyNUQxeFNxX2Q2cDE5X05Id1NUaHF1R3BGYTZHWFE?oc=5",
+      "date": "2026-05-21T07:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Património",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "5008a57625c5ba75",
+      "title": "Notas biográficas - osservatoreromano.va",
+      "summary": "Notas biográficas &nbsp;&nbsp; osservatoreromano.va",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTk2bV9zY3FBQjdLR3R4aUluUE9Ca3pZMnJoR3g1YUtPN2c1Qjd0NUFCYkdvMFFNa2V6bG9GYnB3S1Z1NnlqdXhlUkhaZHA1b29FSVBBX1daUUxGcWk2dC1iaTlpR1JwVmtPaEpfX2U2eDZaZ1gxeW5BYmJiNUhhWHhJVGZ5Zw?oc=5",
+      "date": "2026-05-06T07:00:00+00:00",
+      "source": "osservatoreromano.va",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "18f380a9b36c0288",
+      "title": "Andor da Senhora da Pena em consulta pública para ser Património Imaterial - A Voz de Trás-os-Montes",
+      "summary": "Andor da Senhora da Pena em consulta pública para ser Património Imaterial &nbsp;&nbsp; A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUExSdHVWSU9scEVVRThKUWtlcW9UdWxlRUZTY2wyck1qUGJQX3g3cjRHY2hzTVFlcjlTV0E3dEpWQ05WQ01UOFBnSkR2Z1QyV2xBbXRKVVlQX20xVUVoVVhxQ254YWtuZWl0bnBiRERPUktidUpDTW9aWlhFLUFzYkVxbnFTb2hYa2loV2NMazZnYVVobGJ2NnBvb01oQ1hBYkRfZkJlek53aklGVGc?oc=5",
+      "date": "2026-02-11T08:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Património",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "f559d5e6aca75ce5",
+      "title": "Congresso/Anafre: Órgãos sociais eleitos para o quadriénio 2026/2030 - SAPO",
+      "summary": "Congresso/Anafre: Órgãos sociais eleitos para o quadriénio 2026/2030 &nbsp;&nbsp; SAPO",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQazhPUkhDWl9QVDY5MFBUMkRHd25Sdm9RMVFhZHk0UXlfX2pMd2hKazlkNExwZE01UHhXM0Nxa09EQ0ViV2tjTDhTamtXYmZWbVVZNU1tczZiQ1ltR1lZN2NJc2owWGJkQ18tME1YUk1tWkwzR0g0UDR4MFFhdzBFSE13M214dUdVQlFrcC1nS2oydk1acXFXSk5UdmQ4cmUyUFdFWWlCZFhTc2FFMWE4S1lXLUNVQQ?oc=5",
+      "date": "2026-02-01T08:00:00+00:00",
+      "source": "SAPO",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "c05ca70dad65e687",
+      "title": "“Ninguém fica para trás”: estudantes de todo o país saíram à rua contra o aumento das propinas - Expresso",
+      "summary": "“Ninguém fica para trás”: estudantes de todo o país saíram à rua contra o aumento das propinas &nbsp;&nbsp; Expresso",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMmg0amNnZmNYLURKeGhlbDhfbVZRSXA4NkthSnBfR2tuMkR2ZUg2YUJpLUs0WGx6WGxSS3JqSmdPRV9pMk9LVWdZTC1rakNmeWRDYkhkVlZKTnVOOFI0UEdWV242NWxoSVdTYXpuZWlXRmtndTM3WFJ2Q05oTnhDMHJseTFtUWhzNmZ3MFVnZVowYmhqa0N0c1lRY2U5SEdVMTEzb0w2MzQyZTlrMDk0dGlQYnc0bWtlUDdUWm0wT1Fnell0enUzMFJhUlEzMUVCdVM5Qnh4MA?oc=5",
+      "date": "2025-10-28T07:00:00+00:00",
+      "source": "Expresso",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "78c20135d897ebde",
+      "title": "Empate em Vila Marim, PS vence em 12 freguesias, PSD numa, seis movimentos independentes foram eleitos - Universidade FM",
+      "summary": "Empate em Vila Marim, PS vence em 12 freguesias, PSD numa, seis movimentos independentes foram eleitos &nbsp;&nbsp; Universidade FM",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZVdPV0t6aHZrRWtpWFY0Y05OaldsX202TGJXVzYtLVdFVElUQ2pnZVZsdFFoeThMR0JUTWZMbUExOGtaR1JKVzZHNXBLM196M3ZjRDdKVGxmNUszZ0x3Q29pNVFCcnNYN3FCNlJweWhQaGdoWVlXSnFoSGNUMkRnRkdDSWppNk4wTVdnTVo0U3VldGFXQnpuZkNrUjFTTUJ4RVk5SG9VWmdIMm1Jc1JFMk50OF9GNGQtaW5CZTh6N2VNTm10TloxeGozdmhEMXlYekd0R3BwNFlXR1djRUdRRWxxUVQwRW50LXRIQ0VZRkkwZw?oc=5",
+      "date": "2025-10-12T07:00:00+00:00",
+      "source": "Universidade FM",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "a01d4fca5857daa3",
+      "title": "Freguesia de Mouçós e Lamares: Eleições Autárquicas de Outubro de 2025 - Observador",
+      "summary": "Freguesia de Mouçós e Lamares: Eleições Autárquicas de Outubro de 2025 &nbsp;&nbsp; Observador",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVU1VbHZNLVlUUXEtZnNDTmhwQ0xpRTY3ekF1NVpNV0tMVUZZSEloUkpPNElweF84c3ZDajFpQWNHeVF1VUNtZnhjV1VjM0J4cHhyN3lYbE92SEJPQk1yaWpibzhoWjlYRWpCNmlKUkZqMzF0ZzFaeVVhR0I2WTBxQTUyRzFWdjFlRnhvX2lFQk9lam45WFppZi1XTXR5a3V1OUdkd2xscXQ5Slc2bFlReGdjVjlXdktzbE5OUnctUFNkN0ZCVktnUUZsZ2c?oc=5",
+      "date": "2025-10-03T07:00:00+00:00",
+      "source": "Observador",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "f3719d08892cad5c",
+      "title": "Ministro do STJ aplica abolitio criminis em favor de réus por fraude à licitação - Consultor Jurídico",
+      "summary": "Ministro do STJ aplica abolitio criminis em favor de réus por fraude à licitação &nbsp;&nbsp; Consultor Jurídico",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc21mSWlaTjRUTnF3SWxiQ1RmSDhDbDZ0SWE0dXZpQVg1TGxITUFUZ3d0dnJqMDFsYzFQcEpSWlNXWVlON2NiR3lEbG9LVnNpSUd2eE9rTk5HRVBTcDZ5ZGgwRGxZYlZETUduRlhCdnNVVDU4bVh6R1UydWZPWWxCTUpraGpWY1lONGMyNzhXYUR3cGlFQ19xemZVRE4zNnBLejROMVVzOVNvcWFLSmd6X1RlbllQZw?oc=5",
+      "date": "2025-10-03T07:00:00+00:00",
+      "source": "Consultor Jurídico",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "bf7fd3a692797c89",
+      "title": "Multidão para ver os andores de Nossa Senhora da Pena - A Voz de Trás-os-Montes",
+      "summary": "Multidão para ver os andores de Nossa Senhora da Pena &nbsp;&nbsp; A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVFhaWE3ZVlXajdjcVZPa0l3YXI2cVlqR1BZOElmZzhvTFNobU9jYlM0SXpnQlFqMGgyaHlTNzNvQzI0OU9ZN25PTzdzNzRWTi1NNGJNU1YzMEc4c2piV092UkVZczFZNTJaei1kcEdfZnVMbDJvWGU0aFcyNkZWX1RadnFnM0Fxa0VTR3hQM0tRZw?oc=5",
+      "date": "2025-09-17T07:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "94bab414ce823d19",
+      "title": "Romaria Nossa Senhora da Pena - RTP",
+      "summary": "Romaria Nossa Senhora da Pena &nbsp;&nbsp; RTP",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSNUdpYWlQOHpianNaanRtd3FXYjdlS3NpN251LXhfYm1sV0N6TVpJb2lDeEVsMURkQ0tlOHZuQXdXdnl3cTB1UHJRWVp6QQ?oc=5",
+      "date": "2025-09-14T07:00:00+00:00",
+      "source": "RTP",
+      "category": "Evento",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "7e166c88b34eb552",
+      "title": "Romaria da Senhora da Pena regressa de 12 a 15 de setembro a Mouçós e Lamares - SAPO",
+      "summary": "Romaria da Senhora da Pena regressa de 12 a 15 de setembro a Mouçós e Lamares &nbsp;&nbsp; SAPO",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdHQtOHctQl9Cd09MOHdSSDgtNXNLR0ZEX0VZLWw0ek9aYkFUbElHNmE2cURGX0RwZ1RqZWdodGZ1N2JYcktLY0tyS2ZjM2VxZGRwYlpJcEFPWDdWc1dpS3laYzJ4U0lmUm51LVlnSkdmNE1ZeE8xQmZ0cnB2TFYydVNnSlIxZ09MSmRHWU16WXFJTnFHbUE0b3JUNkpfRzlkMFNmT3NUZEE1VVR4eWFSY24zdTFaOVhiZDFIY0FaUWp6RHc?oc=5",
+      "date": "2025-09-12T07:00:00+00:00",
+      "source": "SAPO",
+      "category": "Evento",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "9c0091c63308971a",
+      "title": "Domingo realiza-se a procissão da Romaria Nª Srª da Pena com andor de 23 metros de altura - Universidade FM",
+      "summary": "Domingo realiza-se a procissão da Romaria Nª Srª da Pena com andor de 23 metros de altura &nbsp;&nbsp; Universidade FM",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMGFfNG1xazV4NnEwNkYzOUc0MGdfUzkzcDY3YnpJQnVBWmxhbzNfd1dtb21YazFtX0FJNzhsTGVsY0otSmFzWG5LaTJrdFdMVUhEZm9WWF9hU21zd2lIYlZEeFVGNUVJNWxCTGJmckVzRXNaY0lZdmtSTklnN2NzRmItMFdsb3dpVFZrWUdxWGNQNDJiTEkwVnpUWFJWSnhQdU9RTU1VaGg2NzJzbDh5UEx2a1dleV9EX3c?oc=5",
+      "date": "2025-09-12T07:00:00+00:00",
+      "source": "Universidade FM",
+      "category": "Evento",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "6e5f5061e6771424",
+      "title": "Mouçós e Lamares: O poder da União - A Voz de Trás-os-Montes",
+      "summary": "Mouçós e Lamares: O poder da União &nbsp;&nbsp; A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UUjI3eTJlUi12YTEzOURKNVkxOHRpdUsyOEVabE9Rd1VSdnVSenFhQXBMSG4xQU5kMmZOVXNQYXZjT3ZTODMxdUE0SWNmYkFjYTA0QkE5NEFEbDZ4dTNacWsyc1dmdC1kakpXMi1pT2l1WG9oSV9B?oc=5",
+      "date": "2025-05-23T07:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "3258c75140558177",
+      "title": "União das freguesias de Mouçós e Lamares - Resultados Atualizados | Legislativas 2025 - CNN Portugal",
+      "summary": "União das freguesias de Mouçós e Lamares - Resultados Atualizados | Legislativas 2025 &nbsp;&nbsp; CNN Portugal",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbGdYMGE4X0J0b29rVjlPWkxUaFItajlWbjNYd0pIQ3pPdEtCeHAwb1JhRkhudEhLWUJDTk1pbWJBaGpmSlUtX2tDc3hLWWtReWcxV2Q5NEpjdnJGQWlSaHVtNXRYVUVvN3had21yMkI3Z3JtcmUzN3QzdnRQZWpGdFVvdWdGT2Z3WENSSFREN1ZVOFVkWmpmdVVQSW1xS0pxSTh6cmYxNUNVMkRBSFh0OFg3enJpRHZSNUZ1ekJn?oc=5",
+      "date": "2025-05-18T19:34:49+00:00",
+      "source": "CNN Portugal",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "68260cd0121eff55",
+      "title": "Vila Real: Mouçós já é Vila - Universidade FM",
+      "summary": "Vila Real: Mouçós já é Vila &nbsp;&nbsp; Universidade FM",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XVTVZSzYxX2dhZnBQTE8wUG96SWdfS3I4Nks3OE1sTDNaUFFDWkJqUi01WHc0ZGg5Y0V3cGRlMk5SdU5EazBYNm1wNGZlOFdaZDFuSmRXZmhyckJvRTg0WlJpUnFvZw?oc=5",
+      "date": "2025-03-21T07:00:00+00:00",
+      "source": "Universidade FM",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "c4522ef5fae29208",
+      "title": "Povoações de Alvares e Mouçós tornaram-se hoje vilas - Diário As Beiras",
+      "summary": "Povoações de Alvares e Mouçós tornaram-se hoje vilas &nbsp;&nbsp; Diário As Beiras",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdXc5bXVwQTF4ZHZjekRUR29DWXN4Y2ktRUQ2YVNrbm4yaWluS3dQWnpqaHVHRWdMTmVWM3BiSi1VaGlXVExTQWJHanBJNXdlcnlDOXBOb0hQbUl0b0s2blJ1TUZTa2hDWkd0eGtGbldBZkNNUGY2NXFZeDNVaGNGSDhhQQ?oc=5",
+      "date": "2025-02-28T08:00:00+00:00",
+      "source": "Diário As Beiras",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "11d29afab0546eab",
+      "title": "UFSC na mídia: procurador indica absolvição de dois professores na Operação Ouvidos Moucos - Notícias da UFSC",
+      "summary": "UFSC na mídia: procurador indica absolvição de dois professores na Operação Ouvidos Moucos &nbsp;&nbsp; Notícias da UFSC",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWpibEsxcmZtWnVUWWNrVC1zTTc0TnZFdDRqTEkta2QxUE1hRHFublVYdERxYU1ibm5IV0FVbTR0clI4VEs1X015Zi1KSndYMGJLVE9VUDlmZUc3T1VRUUpiemxjYUVvd1JiNDZqdHlURjNlNzh5UnctZDdENUJseXphSFRVa0dJOVVnZXgzeWhGMDNuNTBKNlU1STVMUHpEVzNTdmlB?oc=5",
+      "date": "2025-02-04T08:00:00+00:00",
+      "source": "Notícias da UFSC",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "9422a09f8f90ee3f",
+      "title": "A fé em forma de andores que superam os 20 metros de altura - Sete Margens",
+      "summary": "A fé em forma de andores que superam os 20 metros de altura &nbsp;&nbsp; Sete Margens",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFZZUzNYVHRNSUFfM05rRl9zQTRHQ2gwZG43bUx5N0JnNEdlaF9xM0lGeTRNU1hLQjV0R1hxbVlrUktwcVlHNUtTNFdyUXlWVlBGWndmdEoydThJdXdQUXptQ0NtMFNQcnpKcmZGU2dxZ2YtT3lHR094UklCT1ZycWJrMFZDU18teWRhaA?oc=5",
+      "date": "2024-09-07T07:00:00+00:00",
+      "source": "Sete Margens",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "b63547538730682a",
+      "title": "Acontece, neste domingo, a procissão da Sra. da Pena - Universidade FM",
+      "summary": "Acontece, neste domingo, a procissão da Sra. da Pena &nbsp;&nbsp; Universidade FM",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTdJSy1sdVh1YlRVb2ZlSW94R0xQSk9rZDNpRlNnb05FMUwxY25sNUxUdllUb1RlRmsyMjlIaWpnMzQ1UlVIN0I3THZFY3R2c0tMai1wRWI2SWVGN2tUMFhYQlVTbjRvY0ZQZC1McFJkTngybk14WHFjeGpiaFZUdlA2SnA?oc=5",
+      "date": "2024-09-05T07:00:00+00:00",
+      "source": "Universidade FM",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "775cd15fbe295da7",
+      "title": "Romaria da Senhora da Pena - oGuia | Vila Real - Guia da Cidade",
+      "summary": "Romaria da Senhora da Pena - oGuia | Vila Real &nbsp;&nbsp; Guia da Cidade",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kblVPdWNqZ1ROX3V3VGk4YTRMbmlFaTBJdG9HRjVvT1FxbFBWemE1dVJreXdVTU9jZlZNQ0JMN0hHbkxWdTFMc1BOTkp4OTVxRGU2LUxfVXNjZEJZbkVHSXlaSF9Iem10UjFCSWFzdmkzUnR0bkJicHdRUQ?oc=5",
+      "date": "2024-07-10T07:00:00+00:00",
+      "source": "Guia da Cidade",
+      "category": "Evento",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "3ad21d9f34ee826a",
+      "title": "União de Freguesias Mouçós Lamares vai voltar a ter farmácia - Universidade FM",
+      "summary": "União de Freguesias Mouçós Lamares vai voltar a ter farmácia &nbsp;&nbsp; Universidade FM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHdMMHlsOGNyX2xGaTB3ZDRMbUhlOUwyTVhkQWNRTkgxam05bVhVa0xTbF9oVzZua1Y3RF9VVlNFb2RRVHJNTUxZQS03UXhOS05iVGp4dkNRRTFpSWJucHdNaUNDbTl4MHFuWHh0dU5KVDByU1JOaEY1RTdGN3UySXlRZzJPNGZqNjhPLTJSMVA1Um8?oc=5",
+      "date": "2024-03-25T07:00:00+00:00",
+      "source": "Universidade FM",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "cb97f27d662bb5bf",
+      "title": "Ouvidos Moucos para a Questão da Escravidão Sexual de Crianças no Brasil e no Mundo - Diário de São Paulo",
+      "summary": "Ouvidos Moucos para a Questão da Escravidão Sexual de Crianças no Brasil e no Mundo &nbsp;&nbsp; Diário de São Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNFJ1NWpuenBsdTFJTXdDdlR0SjRxRUNpUktFeGp1WEZEUFhEYTIzVURKUkpZLUtuenRENGxaUHBqT0I1azgyT2JjVzFndkJDN0VXMjRFODg2al9McjBDd1JTbHNON0ZyVXFLZlY1MEg5cEFVMTRXS09PTFFfQkU2anJUTl9CT1dETzEyRnI3RG1zdWctbTF5NDV4MDdEVldyX1NZSGRfNHNZU3RSRE5DWGMzTjFkM3A0TFk4eVE3d0dwdGFfYmE4RdIBzgFBVV95cUxQZlBENzJQR3lLUVA0cm1zajFpT2xYTVRnTDdVLW1EcFdEUkt0czdtOVJjd1ByZTdaMnhHSEFUNkszZmJtT3I3OHZ5WVdVOHdQQ0RpVmtpaUwwbkNDbVFvbVJ2Ul9DcHNMVTliNjV0ZkVETU4yQlhsWi1udlhRTzlfeUo4NUNUbjdyaEFaYko0ZW9hanFCQW9jWGV3V3hWV24tU3pVLWxaNjhueEJiOTFGRlNWdVg1MnhQLXBndWhDUnlrVWxOaWRBSm1GWGFFUQ?oc=5",
+      "date": "2023-12-01T08:00:00+00:00",
+      "source": "Diário de São Paulo",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "d45229823fe7f153",
+      "title": "O maior andor do mundo sai à rua dia 10 de setembro em Mouços - Diário de Trás-os-Montes",
+      "summary": "O maior andor do mundo sai à rua dia 10 de setembro em Mouços &nbsp;&nbsp; Diário de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDdMMG5fMW1uSnJqZ1FmSlg3eFpNQ2RZaHF6ZlZGMm84QUhFbWgxZTVlT28yRmEzN2h4YWRVS3JhcUMxQXVhMmh0dWJFc2xXZkpoX0lza0o3M1RfN1J1NkdBM0xLNFhMMmI4RnN6VkdwSTlDcmJyYlFLNUwxaW1FTDI4RnMtMjRRQ0t0VlZzNHFvUG8td0owWjRBWG84Zll5dnF6WEszY0V2UQ?oc=5",
+      "date": "2023-09-09T07:00:00+00:00",
+      "source": "Diário de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "0f918ea1a314ec8b",
+      "title": "O maior andor do mundo sai à rua a 10 de setembro - O Vilaverdense",
+      "summary": "O maior andor do mundo sai à rua a 10 de setembro &nbsp;&nbsp; O Vilaverdense",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS01VclNYMTNsaGJtaXdsbjdCN0hqUjJScFBxT25qLUR5bHZ6N3pUYWMzX1RNUm8xTElkektmMUJzd1ZBY1h5cHE2WjNUYTk2a3Q4YmhPZERPSVNzaUp2Qk5fR3E5T2xiM1F2QWhWTXl3WFIzTVltdThXUXRfNWxXdA?oc=5",
+      "date": "2023-09-05T07:00:00+00:00",
+      "source": "O Vilaverdense",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "6336b3ac89f83507",
+      "title": "Crise na habitação desencadeia novos movimentos populares e protestos - Idealista",
+      "summary": "Crise na habitação desencadeia novos movimentos populares e protestos &nbsp;&nbsp; Idealista",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNThpZGc4NUVfVkZVeWthdXFrNEhMenhMTkpHZkZsa0lTajZ4aDFYQ28wRFdBdVZrZ2hPaV9MRlZUemZqdUdCaUlZeDhJMUV6a24tNDNuR2hYQ08wSmVBM2p2QzRGdndwN3NSVGRxWTdjQ0hJYjljdHExaHoyWFFVaUFDa0VrTTNUSGc3a1g3VmVucVMyY25uVkR0WW9WcXRNM2RNTHhkSUgwb2VDalgzR0pjWWdkMjdram9zeS11dEJKMlhRa2tyVk5zTFhNcHd1MjY1dw?oc=5",
+      "date": "2023-04-05T07:00:00+00:00",
+      "source": "Idealista",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "03044c2ef774de4d",
+      "title": "Junta de Mouçós leva idosos ao médico e ajuda a combater isolamento em Vila Real - Diário de Trás-os-Montes",
+      "summary": "Junta de Mouçós leva idosos ao médico e ajuda a combater isolamento em Vila Real &nbsp;&nbsp; Diário de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcG8yd29qS0M3U0gteTJuVzc4QWpMbzdiNUFEMnh2TTdGNGlPbE84ZDFqbW1IaktJREs4RUFTREs5eHV2T1lvc2RKc3JaNFRqaUtBNWFjaGtmWTdaYWktVUNNbUY3QTVPMW1aNFJZdl8yZnhqak9xSmt0OXVnRTFHTEdYdW5VbnlieDM5NHRFVmkyRUN5ODF1U3VOc2RkS2U1SE52QVd0TE5GTUVvSjIwWlUxejBHZFdzZGluTWhScWNobE0?oc=5",
+      "date": "2022-11-15T08:00:00+00:00",
+      "source": "Diário de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "be837110e114c9ce",
+      "title": "Um só incêndio consumiu 5.800 dos 5.968 hectares ardidos em 2022 em Vila Real - Expresso",
+      "summary": "Um só incêndio consumiu 5.800 dos 5.968 hectares ardidos em 2022 em Vila Real &nbsp;&nbsp; Expresso",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWdyTDFmeXV2bTRyUHpwQkJSUXdOQ0M3WDV5a040WHZacml5RC01V3NhTmo2T0VWRmhoWUZPZERZYlhCZ3h4T2RQcXVYWkxkdmMwUUZZZlJ0c2dRSGROUjhiUUZVcmdKWnRPRE5pVTFNOFZJV1A2YWZmcTBNbXBaV1ZYSWFkRk41REwtX2VFcDJCR1VJcnluMlU0aVVlZTEtWmlWQjF3aFNBWlg1T0dtNlNHUFRrZW1DbmhYMzkwZHhWYVk3a2c?oc=5",
+      "date": "2022-10-26T07:00:00+00:00",
+      "source": "Expresso",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "356aea23ea109dd3",
+      "title": "Barragens do interior português asseguram caudais de água no Douro que Espanha “não consegue” - Expresso",
+      "summary": "Barragens do interior português asseguram caudais de água no Douro que Espanha “não consegue” &nbsp;&nbsp; Expresso",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEc4aFVJYUgzbFlMcmxoa1pLYjkwc3dDR2RXRDFGRjFCT2FSanBKOGsxdUgzRnpHa3l3SjZJaTVUT2c0bmVSMHdyaUdIaXlQdjJ6UmlaYmtid1diRTU3V015bGtBR0JxSjRBSkdvYUVadkIyV2dCRGFzcmV6YUNwZENxUzBRNmE5dUVhZUdjX0tyM3BlYXRpNlFvTzJkRmEyQkpLTGJvcU1MWHloXzNJSTVqRW10bC1ueEp0MHZ5Tm02aVdZUi1lVkRjSXJKLTNOVGw2ZE5OTlE?oc=5",
+      "date": "2022-09-28T07:00:00+00:00",
+      "source": "Expresso",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "1fd7b41b55770216",
+      "title": "As festas em honra da Senhora da Pena regressam à União de freguesias de Mouçós e Lamares, em Vila Real de 4 a 12 de setembro - Universidade FM",
+      "summary": "As festas em honra da Senhora da Pena regressam à União de freguesias de Mouçós e Lamares, em Vila Real de 4 a 12 de setembro &nbsp;&nbsp; Universidade FM",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUXp0TzlTeDVXd1BpZWNOWnBPOW5DdnlkMmJhT0pBVy13OFlrZU14SjdyWFpPclZKRVBRYi1iSEQ2RFV5LUUxX1RxZGtVMFR3ZmppLUMweWJPeTFYcGpqb0poSTBDTXpNUFBDcFgxSC1EN2lHUl9maGtZcjF5YWdCYUxzYVJhTmdWUUdxTWhYS1Z3UElUV3JKOWdhaEtSaVFXMTNPV3RaWGs1WFl4Z0ctYi10NVo5aG9tS0xvSU5DZ3hYUEdOOHRhTzQ2bkp5ZTUtekhzTlZrV2pQeWl6eGt4RDgzNUFyc28z?oc=5",
+      "date": "2022-09-01T07:00:00+00:00",
+      "source": "Universidade FM",
+      "category": "Evento",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "205f6d0822e313d5",
+      "title": "Vila Real: festas e romarias - Agência ECCLESIA",
+      "summary": "Vila Real: festas e romarias &nbsp;&nbsp; Agência ECCLESIA",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RLVQzVEhsUkhyeEc1VXFscEhrbmltRm43QUV1LXlqRmxrQkYyc3hIWmFfXzRRMy1vbHNKMXJrS2hIa0JFVTRXS1d4M19OZkZ2NmhqYnBOOGpfZ2gxVXBSVmZocWtmMDVQLW9aZFZqd2U?oc=5",
+      "date": "2022-08-26T07:00:00+00:00",
+      "source": "Agência ECCLESIA",
+      "category": "Evento",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "ad243e8a3a3f6a2e",
+      "title": "Duelo de campeões no pavilhão da UEM - O País - A verdade como notícia",
+      "summary": "Duelo de campeões no pavilhão da UEM &nbsp;&nbsp; O País - A verdade como notícia",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSG55bkk4TzVuUXp2VlhsRTRlcF9yMWxOSk1vZ1hmY1ZpOE1HMzZuWEtOTVJNVFFxQ0I3QjJBMHY5TFluSGlmYUJXZ0FBMmNRcVJjaDdrdmM0Zk5nSUdMRmJ4eU5tTkdl?oc=5",
+      "date": "2022-06-29T07:00:00+00:00",
+      "source": "O País - A verdade como notícia",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "6a88be15f51dae39",
+      "title": "Europa ignora pedido da OMS de adiar a terceira dose da vacina para ajudar os países mais pobres - El País Brasil",
+      "summary": "Europa ignora pedido da OMS de adiar a terceira dose da vacina para ajudar os países mais pobres &nbsp;&nbsp; El País Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWm1PSjhCNU5tanRQMENHbGFtemhKb0I1UGVsUGNjWC1wQzdpT01EUWRxWUo3d01qaEFZYnBLOWpVelE2RGdzbmlDZEV1ZEhQQ0hJb284M3J2SElocnVRWm90ZmMtaFMxSUhzV1J2MXBIeUwzb0pfOGFXSm4xMjBYemNTRzU1eXY2ZUdxazlvZ1I5Zm05ZXZ4RjN6Qlk1WmJZS2JXSFEweXpXWFdtR0hzY0k4WmM3cWwtT0pHMkFaWmxmdEdNdFRJb1RtaTRsYXZxU3llZTh1WXpWUElRbzltTmtR0gH2AUFVX3lxTE5KNHN1c0RMTEZDYk9rMThVYmNrUlhDNmEtejB5UVB5TFY2aU05RUhsTXFGN1BBVFJGSVNVNDhmR0dSblM3R01PV1poNzRCUkhvbDc4bjU0WGZTVU8zdUpXTmtzTXVYMERQZ2E4RG9mcjBSOVVRazBQbUl6elZOSFNVeVotZVZWeFhwX0Nha2tnd2cyS0M5d0lQaW9iTWQzZExsM1RTam8wWlMxeVppMWJkWWZKcWhKZnBiSVNvdDV2UThkQ0FpVGdJWFozY01TSmlHMG50Sy1mMVRKZV8xVG8wcDBNX0RjNlNPN3Vva3JucVJmVHd1UQ?oc=5",
+      "date": "2021-08-05T07:00:00+00:00",
+      "source": "El País Brasil",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "a23dd87c40cdf45a",
+      "title": "Inaugurado o Espaço Cidadão na freguesia de Mouçós e Lamares - Universidade FM",
+      "summary": "Inaugurado o Espaço Cidadão na freguesia de Mouçós e Lamares &nbsp;&nbsp; Universidade FM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHJuZ1ZEVG92S3JrUFUwekQwZVRRcmo3cE1TMVZiNnpiYk5uM0JvSzVUWmV0TXRvR09DVEg5LVpPcmdjLURsbE9qOVpkVERrVlF4bnp0aW5NUk5yWkp4VlVJenhpRmNnVHZpQWszNkR0bmhVc0xLWHEyd2p2RmVUN3ZncHFxZ1JzY3ZVTmttYnNHblE?oc=5",
+      "date": "2021-05-17T07:00:00+00:00",
+      "source": "Universidade FM",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "e85700a386c6c3e4",
+      "title": "Freguesia rica em história e cultura - A Voz de Trás-os-Montes",
+      "summary": "Freguesia rica em história e cultura &nbsp;&nbsp; A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5c1hGRkExbzN4NDZYbWJadi1QX1dBV2pmQ3VOcTNzQ0hsRkZmMy1zcC02cGFmMGRwRXJaTWlta19Ia3pkXzRTSzBxVUNMOFJvMExKUktpQ1lxWHFSR0JJbUxSWWE3SVJJcFRuZk5WM0lqcXZXeTAxRDNGVQ?oc=5",
+      "date": "2021-04-29T07:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Património",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "005ced1ad7170546",
+      "title": "Operação Ouvidos Moucos na UFSC tem novidades - ND Mais",
+      "summary": "Operação Ouvidos Moucos na UFSC tem novidades &nbsp;&nbsp; ND Mais",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUVTUzBWTHUxRVNGQkpsbU0tbjNIenFPUzFvZTFoTF9SQmNyclA4ZVpOUkV6ZjcxZ1JrLUhCUVdvNXVjWXpoZlg3VzVZbmFfLTQ2eEFLTnBqWnVwM3ZkMEpiNldwdng1akR4czJOcmtDQ1pnQjFjR1d1MUlPUFlKaDgzbw?oc=5",
+      "date": "2020-11-17T08:00:00+00:00",
+      "source": "ND Mais",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "08ee6ffd7301fe88",
+      "title": "«O Sagrado e as Gentes»: Maior andor do mundo da Senhora da Pena «tenta tocar os céus» (c/vídeo) - Agência ECCLESIA",
+      "summary": "«O Sagrado e as Gentes»: Maior andor do mundo da Senhora da Pena «tenta tocar os céus» (c/vídeo) &nbsp;&nbsp; Agência ECCLESIA",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0taS1ZVWTdLY2lxV3o5M1J6ZTQyVDBzUmJYLXJyclo2a2xKZUhKSTlObFlJenhCcVdySW9nZ3lyd1YxNDJ5aHI1VnJYVzNCWWhMSHdmaGw3bjRaVTFzZkJZN3V5MzAxT0xHSkJkS0V5NHM4MUZvMGxxT2t5bGVGRnljaXNBb3BYRWlTcWVNdjh6WWI1WEI5RVhMSklZaFBpdjFIRzJOaTVtcWZqaWJCQmxYR0wxbUJOVXRWNEtZYzhGaXc?oc=5",
+      "date": "2020-07-10T07:00:00+00:00",
+      "source": "Agência ECCLESIA",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "74267d0a4331c1c1",
+      "title": "Arguido por queda de andor em Vila Real que causou um morto nega responsabilidades - TVI",
+      "summary": "Arguido por queda de andor em Vila Real que causou um morto nega responsabilidades &nbsp;&nbsp; TVI",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQUcxY2lhdlpDZVpVODAzYTZmaE42MkRvcldCQmRhVVZmVnlRcFlEd1NMZXRpM01kd1RabkZBS1ZzRW5rRjJfZUdnS0JiQXYtZngyZkpsLWQyc0toRDNiNXZUMUprSjczUTVOUkM0c3FONVZkSE4wY3FNQjN4LUo2aGljcW1IdFR6blYtZThuZDNfNzI1MnpfSWV0M1d5ekNTVWNjOF9vUDlHZXBoOXNSWGtDYlYtUVFYN2dtdEJiTmdVa2pGRmh3TU5TcmFiMnBGLUExQUJvaFlNUQ?oc=5",
+      "date": "2020-07-08T07:00:00+00:00",
+      "source": "TVI",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "f4c2cb0d1c8193a8",
+      "title": "Juntas de freguesia do concelho Vila Real disponíveis para ajudar idosos e doentes crónicos - Universidade FM",
+      "summary": "Juntas de freguesia do concelho Vila Real disponíveis para ajudar idosos e doentes crónicos &nbsp;&nbsp; Universidade FM",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2k0TFZJRTlEeEtSWDROamRSQ0Rrc1EyWHdMZGI1NG9IajlfZUl1MFRQdXhNUXlrUWs1QU5ZV194Zzh5X1JoYUh6cUx0TkdTc0d2TzJfZ3ZkLWJuVzM1dkJscEJHZ3AtU1FnZTRtZnVKNmd3eERaY1Mtdm5OQUYyTmxyVl83NkE0eWVRdDZsbDdpN1pRMmE4TnIwVnNjbVp2dUxlTm5laUV5bU9nSk1vUjdaVS02MXdHWGt5Qg?oc=5",
+      "date": "2020-03-17T07:00:00+00:00",
+      "source": "Universidade FM",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "3b113ae3a5b9ed69",
+      "title": "Ouvidos Moucos: conheça os 13 denunciados pelo MPF-SC - G1",
+      "summary": "Ouvidos Moucos: conheça os 13 denunciados pelo MPF-SC &nbsp;&nbsp; G1",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNWlqRmY4NWZXVjRuMUhpWXo4dUppSVJJWkJacTU1WDE2U2dpX1F6alozeUFGMDFGVFFTTk0wWFI1djdROFdlWi13b3VZVGVoUHZNdTdsT2lUTUg1a2FqT2ZnZUNtdjBhMnRIeXFwdHozSDJheGhWbUQ3U0g0NVdEcWJ0d25NclcwN0dMRS1VLU5OX1R5UUVycGZqX1NZMXJiR0t1OTZOMUVfTGJPbjlBbGl0VjR5eVnSAcYBQVVfeXFMUDBETVZmMVdad3dsRGE0MTEyV0ZDTV84UU16YnBUSnlBMUVrNmx2Ujh2WkdGRWZSRXhKdUZmZGprREdKbnhtVWhuSzY4LW5IdlJQYUJXaTRrWmJVSVU2b2xOdHVreGdIbUpKdkk4eDZkUFlxQTlVZjFZTnJnRW04dUpadHdRVGpBa0IzRnpFQzNQcm1paTRoUENOampGZmZucUN6R3ZqYklralBRRUgzMGNWOGMyZExDM2s0SGNMOUhfb0ptQVNB?oc=5",
+      "date": "2019-07-11T07:00:00+00:00",
+      "source": "G1",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "e4a7de771378fa24",
+      "title": "Operação ‘Ouvidos Moucos’ - Notícias da UFSC",
+      "summary": "Operação ‘Ouvidos Moucos’ &nbsp;&nbsp; Notícias da UFSC",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qeTB1WDk5bGk1TnM3eFI1eTVmSmRDZWhnOEJzcEN3VXZlNHotVV82Q2JjMkZrbHV5TTN4aWExVU54UEVFU1hNTGNQVHhfT3FTQ0pTRW9DSDlWWXFYcEJvUDNVdWo?oc=5",
+      "date": "2019-05-01T17:05:03+00:00",
+      "source": "Notícias da UFSC",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "9691da9a0517c8d2",
+      "title": "Cancellier - Notícias da UFSC",
+      "summary": "Cancellier &nbsp;&nbsp; Notícias da UFSC",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OS1lUSTlfSmM1VVFZWlZEMWNndlc0YzdHaWM5WV9oTk9wVnRTRS05LTBWWngzalZ2MThDNUxMRUE4VjZjQlRDUWZ0eFl4THhlaUJZ?oc=5",
+      "date": "2019-03-02T04:38:11+00:00",
+      "source": "Notícias da UFSC",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "3306dae46070cce8",
+      "title": "Banco de Moçambique faz ouvidos moucos e coloca em leilão mais bilhetes de tesouro - Carta de Moçambique",
+      "summary": "Banco de Moçambique faz ouvidos moucos e coloca em leilão mais bilhetes de tesouro &nbsp;&nbsp; Carta de Moçambique",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFROcllRM1dkQzhjVmZzS2tvVzNpNTNzX09LVHNkenh5Nk5qZ2NxbmotSk9lYjFOSk43S2VjZWMzQTF4WVNRQjBvdkpJSmF5czZ3WHlaYTc5UEwyVkRSRDRwcU4tMDlGMnpPZTNxNHhzcTd2VzlteFlvWVBmVFE3anI3bFBmR1BOS2Fhay0wSmR1WGkwS1dQRDhpbFRQazZUX2ZQbmhEbDJuU2NqbDJRbERQUTh2dmJpblRWUm4ydWFmbm13dkYydnpHRUo?oc=5",
+      "date": "2019-02-18T08:00:00+00:00",
+      "source": "Carta de Moçambique",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "b649fdda2d2d9204",
+      "title": "Delegada na equipe de Moro integrou Lava Jato e operação marcada por suicídio de reitor - Estadão",
+      "summary": "Delegada na equipe de Moro integrou Lava Jato e operação marcada por suicídio de reitor &nbsp;&nbsp; Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU2o3MHZ4Y0tLeXV3bVg0c05WSjBvcmpySkF0MnBEc3lGc0FobVJ5MTZITEVTd0t1X0x1ZVJKVjJOU2phN1dnNGo5eG9jQjV1amhpdTFMZXpJbWxHRDcyTHc1eDNLdXQwY09lLURpU2dScTE0STN3ajVDbHRpVE9rVmItNEh5ZjJBWjhlamxDUmRTenhDLVUtQmJyNUM4bVFKRzFxc2NTbjNkRnh2c21KMTBDNnZOT0NncDV1Z3VWRWk4d9IBxwFBVV95cUxNdDlyTjBYZG5pVGl5X0dzSGotUVZzU1hwYUF4UkVMNnFpT2FaZ2RoaXFfaV9vVEVTaFdzNkpvMEh2YnB6R0pwZTU0ME4ycUxITnNYZi1kdWl0SWJWcWdkdGpBSFU4eUdvZEFseU9CTFBoelpXZy1rbjFBTWNmSHZFeUdSRlNjeXFJUF9lOG9tNFhrR1Y4dGxQVFBGb2NTWkVsM1NOT3MwdEVla0s4NHRKbUNWalpSQjBkcEgwdUZEa3p0bDlCNmlr?oc=5",
+      "date": "2018-11-19T08:00:00+00:00",
+      "source": "Estadão",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "1e8278500ba65ecc",
+      "title": "O Muro – sinal de alerta, ouvidos moucos - revista piauí",
+      "summary": "O Muro – sinal de alerta, ouvidos moucos &nbsp;&nbsp; revista piauí",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zMDBUQ2I3TDJhWnhhQlFFbXBUOTZIWkVUdThOcm9iNWZEWVB5bGpNUFRPVy1MSXVCNFhUa0xhTEE0c0UyY1ZuZ3l2cWpGLTZackRtUTRMak9fb2F4clR2YWc4Z19EY0tZaFp5UWsxVjhoOTFMTVE?oc=5",
+      "date": "2018-11-14T08:00:00+00:00",
+      "source": "revista piauí",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "cb98dcfb39ebf42e",
+      "title": "UFSC recebe Eduardo Lobo, professor afastado pela Operação Ouvidos Moucos - Notícias da UFSC",
+      "summary": "UFSC recebe Eduardo Lobo, professor afastado pela Operação Ouvidos Moucos &nbsp;&nbsp; Notícias da UFSC",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdXZrU3NwUTVEM28yVFllT3dCZ0s1dmdFcDVRUDE1eVM3aXlVRF83ejU5V19qdVZMZUFXNEh6T0l4aFFPMmdFLVliTWd2SXI1S09jV3NTZUI4TXJGZFRobTZ5WnRIOXo2NHJLc1A1bzRsUngyVEk2bGJEVmwzX19yMkV0Q2tlSklsYmViZHpqYnNpMjhTTEZ3ekgwdmRVVjVaYVYydHJVQTBSUQ?oc=5",
+      "date": "2018-09-24T07:00:00+00:00",
+      "source": "Notícias da UFSC",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "53bb04b5d92875d4",
+      "title": "Um ano após Operação Ouvidos Moucos, UFSC recebe professor afastado - Notícias da UFSC",
+      "summary": "Um ano após Operação Ouvidos Moucos, UFSC recebe professor afastado &nbsp;&nbsp; Notícias da UFSC",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlFFT2FycGJYS2E5cThTc0F4eU54dFBmazlwXzlwN0x5MlNkek11bUhHeThIcTRYNzRDT2dpcFpsUWVGZXJ3VkwtWk82X1BmNnd1Tl9ORkVuUjVHcnotQWd2MTd5eWM4bjBKVUZjOWI4VGVkSENfWVY5b1NLUmFpQldUdEh5eUo5UUhaQTRRM1VOMnROQ3ZuRGw2Rm5iWVRVbFE?oc=5",
+      "date": "2018-09-14T07:00:00+00:00",
+      "source": "Notícias da UFSC",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "752bc008322cdf2f",
+      "title": "Outro professor da UFSC é intimado após criticar PF em formatura - Folha de S.Paulo",
+      "summary": "Outro professor da UFSC é intimado após criticar PF em formatura &nbsp;&nbsp; Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUM3cmZHdmwxNzYwOGQ3VmlBT0hCdS1iR3BMS01GU1Z5N1NEajVCajkzeUFzN0NaX0Y2OElHdEpFNmxuUmNzVDRTSXBMR25lUml1LWFtMU5XdHJ4d2NtNUJIVldRLWxjQ09BSTJLcHB3T0ZJWTFMdGFjejBTb2g4d3o3OEktbEhrS1JxUzhiRGtQekJ4d2xOenJyNEk5QVlpOVM4bWhiQ2JvWmJyM2hEdWRqTmc5a183T1HSAb8BQVVfeXFMTU11OFhFckVTZWJVNi05UUlndURDNXJxQ05YXzNPNjFSZm1XcjRUMkJjZXNXdld4NnREYVVKcVU2RlJZVjhscnVULTJDR1JEbHJUQS0tTXUtWlYzbjNrbkFKZnc2djBHUmc1RmYxZ3FPdzd3aGo2Y3l4REJMYnFyRXhJd1BZNEpEWTlBNUN1MlZwa0hHa1V1ZS1BS1RKOGpOaUd0WU1WMzRoUnlOZWRkVEgxbmhyckNGcW93MGZZcVk?oc=5",
+      "date": "2018-08-02T07:00:00+00:00",
+      "source": "Folha de S.Paulo",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "1d8915dec12ee861",
+      "title": "PF indicia filho de reitor morto e mais 22 por desvios na UFSC - G1",
+      "summary": "PF indicia filho de reitor morto e mais 22 por desvios na UFSC &nbsp;&nbsp; G1",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU1doRTQ1Vnc1TnptRzR0c0YzeVpHYU5uQnRDWDFQeVRtZmViNlJHb1dscnpvYkRlUmxYc1U3RFZUYVMwWEJUTzJrZDdYRGNLYXVsdXVSRk9kSVowaVZ3NzBxSjc2bmF3dTZ3Wl9IUUVIX01qWkRTMlNFX0lodXNDTnY2VnlCdEUxa1JSVDFpMkJRaUluQUJaWTRNUkVBY0JOZi1BaDMwTDZ0MzJTV3kyNE91NVpLekFSRHZjVHZ0cw?oc=5",
+      "date": "2018-04-25T07:00:00+00:00",
+      "source": "G1",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "49e993650aacf414",
+      "title": "Delegada da Lava Jato vira superintendente da PF no Sergipe - Folha de S.Paulo",
+      "summary": "Delegada da Lava Jato vira superintendente da PF no Sergipe &nbsp;&nbsp; Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnpEQXhYeDVGRGhSbXVwQU5FNjZpV2Q5VFdnbGpMbVVPTWFZSmMtUjJXRVBGMWliMVV5bGp3R2p3TVlVYVJlRmgyczhFUVItUmNzd3p6WU96emU3VkpEU2xjU2xGZm5WR1p0UXdwbFhwVml4OTFmZHluQXdMbmdONjg5Uk5NWmRkUXJIcWJPVHhRdEFfMmd3X2ZaNDFsblltOHdzTkx4X3pHNmQ3eVHSAbMBQVVfeXFMTm9BM19mMEd5dlJBend2YjBLZmJOQ3JFbS1CdFRfb1VaTGllTTNnTmlqbkdhMnFFN3FZNjM0bXh2enllYmNKcDI4ZDhib1JSVjdKQWVReWRSQUkwdUpKWjFCZGRDVzNsc25BYURRc0pXNi1kZC1ZM0RGRFQtcVI0RnBYQkVyMW9Yb182enBkMzQxaFloWngzVkhsb2I0eThjQWFNRC1rVDdBQmxSc2ZsUzVWS1k?oc=5",
+      "date": "2018-02-22T08:00:00+00:00",
+      "source": "Folha de S.Paulo",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "e75b8decf73dd839",
+      "title": "Mensagens indicam que reitor da UFSC foi avisado de operação sigilosa da PF - Folha de S.Paulo",
+      "summary": "Mensagens indicam que reitor da UFSC foi avisado de operação sigilosa da PF &nbsp;&nbsp; Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSDg2UWk5Mk8ydGd6ZnFpTWRfTElIQlkzNHZpZm90MEFZTlEyUTVJaHZCYzlGTXRkeFdMWGF0Sm1FVzNyZTY2MjRRRDFsN2ZzbDBzbV9rLTBOUFNvTzdCa2x0eDg4LVM3YzlnS2lmR2VMaXFUUS11SDVLR25LQzdSVnpOanRVVFJSTVg2TkpvZUo0MEhhdWZKTlVobG5xNklIckNnSDhLd1VFWUVMSk4tU21hcjFzNTBodWF6U3pvUHJHTkXSAcgBQVVfeXFMTkVRQ2NxU1lmcEdBRUZmRVMxc0R5RUpDNF96MnVlR0NEaU1jUUNHd1ZlR0tXTVZnbjA3Vm9LQ3ltTkRhSEFDZXNxUGdub0ktLVFMNm5Qek1nLURMalRBUUFJdjdfaGhFSDluSlNJb1RWTDJVd3hmWFJvV2RVcENiajJCb1pJMExFNEFDODRDREpDbmhFb3NOYmtRSUpNbDd0SkRhdHNQZkVBTkc4TGdNdjRUU1QtUVpOYTlzNXB2SEVuSmlFeHFmeDg?oc=5",
+      "date": "2018-02-09T08:00:00+00:00",
+      "source": "Folha de S.Paulo",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "d9b495b4733d9189",
+      "title": "Assessor produziu parecer para eximir delegada da PF em sindicância - Folha de S.Paulo",
+      "summary": "Assessor produziu parecer para eximir delegada da PF em sindicância &nbsp;&nbsp; Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaE84LWZBWUJCNHNyZ3Y5d1VEYWdVLVJrdmdzZThuNWNUMThnMmQ4SkRYNWx3YUNwVWg3SS1vbVlxTm1lc1RBOFJwUm1aMHZkNXBqNEM1bmlLQXhnTV9qdWV0ckVEamZMOHZ4aTI5akgySThmR1Atb3YxNkdFUGVXdFlsSE1kSXIwekh4VXlwaV9TU0dJc0ZrOUh0QTcxM01hZkxYUDVyYncyOU5MVVlDQWwtcmJTUEhFeGJFNHNieWlFeDTSAb4BQVVfeXFMUDR2Z2tXeWV5bEExOHUtX2htVnR4dkRDYkR5a2dHaVNEYTNsMHlmSXBkRzF2NFFMblFSTmMxcTJUaVJhdHdKWnZ1ZjF6SDAteEV6a2l2YXRxRVBqZ3dWdEJQcUVCemVsVEh3X1BLZmh3RVJQNlhMSldDcWlXVmRLUFRTaWtZbnRrNFJFV2pib1Y5SUZVb3VwNEx2T25rSWNKSW1ya2FaSUFnN01vcnRubHJmaTRqUFBRYTlKT1RrUQ?oc=5",
+      "date": "2018-02-01T08:00:00+00:00",
+      "source": "Folha de S.Paulo",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "17d0d0b108d6e3d0",
+      "title": "Depoimentos reforçam suspeita da Polícia Federal sobre reitor da UFSC - Folha de S.Paulo",
+      "summary": "Depoimentos reforçam suspeita da Polícia Federal sobre reitor da UFSC &nbsp;&nbsp; Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYUw5ZktBUERVbXMxRXRicnVoUW8tOWg4YWVCRlJjeEotMlJHUng0cGw3UlBzMWdmelVVaDk4eUpCQUVFTVpSUmVDaUNXM0lJOWNRQlR5Z0FERjhIRXI1dUc5RnpCNW56bERpeEtVYVp6UFAtNDdud0ZWQXFLd1ExaFdEUVluZVFjY2tTN1pYTHZVMmFpUHlmWXNtTWpMV2xEcDV1cUdLZDVmdkNSRVlra2ZrTzhzUlhZODdZWnNqUkQtd1pqU3FmamxrYw?oc=5",
+      "date": "2017-12-22T08:00:00+00:00",
+      "source": "Folha de S.Paulo",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "b22e4d18cad7e70a",
+      "title": "PF prende reitor da UFSC por suspeita de desvios em cursos à distância - O GLOBO",
+      "summary": "PF prende reitor da UFSC por suspeita de desvios em cursos à distância &nbsp;&nbsp; O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlJyWGFHcDBfT0xmREx6WjQ1VktFSXZrb3Q4dXFnYk5FSWVRSlFhWXBUZE9QSENnbV9iSUN3Rl9ScmNNM1JneTdpREhWYlI4dHVNN05ubTBxNmY2RER0VzgwY0YtZUo3WFF2U09hdWRlRFVkUGVmT0llbkFISndXVG5YcWdLNzRncUxudEhXT1M1ODNtczdKUEhxSmFNWjdpWGFDT3VXdlgzRTkxZE9XbNIBvwFBVV95cUxPLVFONW42NGpUQUtWWVZmb0UxTGptRFhuMmJtY0ZzeDNnLXFjZURPNUp2VC11TnR5YUx0bTFkLVFxaEFfai1EMWJ1cGExQ250NThNNVhySFJWb1M5emstckRoZkR6R0pKTmdzYzF0V1VUN0c2eXpqQTdHXzAyYlRjTVl4SWU4UFpDRHlVRU9ySW5PdDFLUmZ4MEJJMDlaWE9SM1hXWXhDdjZMaG4zbmMxZUEzcDBJTXl2bmNLeTNQRQ?oc=5",
+      "date": "2017-09-14T07:00:00+00:00",
+      "source": "O GLOBO",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "0e68867cbcca87f1",
+      "title": "Reitor da UFSC é um dos presos na Operação Ouvidos Moucos - Terra",
+      "summary": "Reitor da UFSC é um dos presos na Operação Ouvidos Moucos &nbsp;&nbsp; Terra",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON1B1eW5FNndrcklzeFg4U2F2clJ6OGRHbUtzOWtreWUyUHN3cVZWT0MwTkpwakZYZ1BPVFlrTkN6TS16azZxSUl0aUpOMFJSNTNxcWVoYlR3YzJWYUh3cWdJdGNjN2tFQ3QzRU9LMkVtY1luTVdLU091ajVieXF3SVhHb2xxblY0dzl1NmtmeUxUTnhaWjdvVlZTOXk3NmN5RFhwMkdzU1FIejA4UjlYSWhHMTlhY1VJenVyR183SVRCRnl4a0o2eEp3Nzg2SUJZVWppRi1JVHZiWkVJTmZZ?oc=5",
+      "date": "2017-09-14T07:00:00+00:00",
+      "source": "Terra",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "99c38a42ccfabea7",
+      "title": "Reitor da UFSC e outras seis pessoas são presas em operação contra desvio de recursos - G1",
+      "summary": "Reitor da UFSC e outras seis pessoas são presas em operação contra desvio de recursos &nbsp;&nbsp; G1",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2NJdHFFbk5VVEk0M0plM0lkTnBTdjJsalo4WnJWV3M5RWs2am5FSWhzRE5fenFaNWFWbGROQ1BlZVRRSG4tQTZWYVloZmhoM29YNUo3RlFYVEZfSEozeWNSR1FaeWxZaElQWjI0b0pHN1RYNWt5MnlVSEMwZEFZUk00MTYza3otbWpKN3ZlU3Zkai1WRnVJY1ZOekNWWE1sZEtPOS13?oc=5",
+      "date": "2017-09-14T07:00:00+00:00",
+      "source": "G1",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "ef3634bf1c1f2614",
+      "title": "Tempo em Mouçós. Previsão para 14 dias - Meteored Portugal",
+      "summary": "Tempo em Mouçós. Previsão para 14 dias &nbsp;&nbsp; Meteored Portugal",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kSVlyU1VqM0JzN3JJZURUcGdLMEdub05oZ2VvVVdwVWtHcDZxbUR2NHhDaDVFS1pjZHBIRmExVEYzbEZfMXc?oc=5",
+      "date": "2017-02-11T00:10:40+00:00",
+      "source": "Meteored Portugal",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "3d93428c2591a1b5",
+      "title": "Mouços - Srª da Pena - Vila Real - Diário de Trás-os-Montes",
+      "summary": "Mouços - Srª da Pena - Vila Real &nbsp;&nbsp; Diário de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BdTdDeVFveGFYamo5MnYzb1dSTUxNVHdfRUxaNS1lS05MUDNKTjM5YTdrdEtzUHdST0hBRmg0ekpHRlhQazJvVnUzU3JJVjNiMjd1RjlMaFZSZk13X19pUGUtYV9OOWl0VGswcEg1cHJUNC1HNWhIMEthR1pYdw?oc=5",
+      "date": "2016-09-13T07:00:00+00:00",
+      "source": "Diário de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "c8186a83140a1cbf",
+      "title": "Senhora da Pena em Mouçós - Diário de Trás-os-Montes",
+      "summary": "Senhora da Pena em Mouçós &nbsp;&nbsp; Diário de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16cGRBTnl5NTlFbjV5VGZ3SDV6NTNKTGdIRFRfc3VVTXV6b0t5VUJEMWZCTTZJNWx6bWZzZUdNTng3dlRKNm1TbnFoblMyN0pBUF9LVlJkWWZQQmJ2TUU4QjNjT2pjQ05IV3VjRHR4MzdsLU95X1Nsc2h3?oc=5",
+      "date": "2008-09-15T07:00:00+00:00",
+      "source": "Diário de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    },
+    {
+      "id": "ec018a3c1aef25c2",
+      "title": "Nossa Senhora da Pena - Diário de Trás-os-Montes",
+      "summary": "Nossa Senhora da Pena &nbsp;&nbsp; Diário de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BcGtPS2U2bnM1eDVpU3d4WW1ubkJZNVg1cFFQazRzWU9aWTJCbUFPaGxYLW16alBVbDM2TDlHYUJXLWtCc0wzUnF4bG4xbnh5eDg2dzNHQjdwaU84Yk03Xzk5ck5CNUlPUFpacm41ay1uOExq?oc=5",
+      "date": "2008-09-07T07:00:00+00:00",
+      "source": "Diário de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós / Vila Real"
+    }
+  ]
 }
