@@ -1,1 +1,31 @@
 
+name: Instalar Radar Mouços
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  instalar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obter repositório
+        uses: actions/checkout@v4
+
+      - name: Extrair projeto
+        run: |
+          unzip -o radar-moucos.zip -d /tmp/radar
+          cp -R /tmp/radar/radar-moucos/. .
+          rm radar-moucos.zip
+
+      - name: Guardar ficheiros
+        run: |
+          git config user.name "Radar Mouços"
+          git config user.email "radar-moucos@users.noreply.github.com"
+          git add -A
+          git commit -m "Instalar projeto Radar Mouços"
+          git push
+
