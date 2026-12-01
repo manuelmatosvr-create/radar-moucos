@@ -18,7 +18,7 @@ jobs:
       - name: Extrair projeto
         run: |
           unzip -o radar-moucos.zip -d /tmp/radar
-          cp -R /tmp/radar/radar-moucos/. .
+          rsync -a --exclude='.github/' /tmp/radar/radar-moucos/ ./
           rm radar-moucos.zip
 
       - name: Guardar ficheiros
@@ -28,4 +28,5 @@ jobs:
           git add -A
           git commit -m "Instalar projeto Radar Mouços"
           git push
+
 
