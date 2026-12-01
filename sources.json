@@ -1,15 +1,29 @@
 {
-  "description": "Termos de pesquisa usados pelo coletor. Acrescente pesquisas específicas das aldeias e associações.",
+  "description": "Pesquisas específicas do Radar Mouçós e das localidades/associações monitorizadas. Os resultados só são apresentados como locais quando o título ou resumo contém uma referência local explícita.",
   "queries": [
-    "Mouçós Vila Real",
-    "Moucos Vila Real",
-    "Mouçós associação",
-    "Mouçós festa OR evento",
-    "Mouçós aldeia",
-    "Mouçós património",
-    "Mouçós Facebook",
-    "Mouçós coletividade",
-    "Mouçós junta de freguesia"
+    "\"Mouçós\" Vila Real",
+    "\"Moucos\" Vila Real",
+    "\"Mouçós\" associação OR coletividade OR grupo",
+    "\"Mouçós\" festa OR romaria OR arraial OR evento",
+    "\"Mouçós\" património OR história OR tradição",
+    "\"Mouçós\" junta OR freguesia OR obras",
+    "\"Abobeleira\" Vila Real",
+    "\"Sanguinhedo\" Vila Real",
+    "\"Lage\" \"Mouçós\" Vila Real",
+    "\"Bouça\" \"Mouçós\" Vila Real",
+    "\"Varge\" \"Mouçós\" Vila Real",
+    "\"Lamares\" Vila Real freguesia",
+    "\"Mouçós\" escola OR EB1 OR atividade",
+    "\"Senhora da Pena\" Mouçós",
+    "\"Banda de Música de Sanguinhedo\"",
+    "\"Associação Desportiva e Cultural de Sanguinhedo\"",
+    "\"Grupo de Bombos Águias da Lage\"",
+    "\"Grupo de Bombos Os Bartolomeus\"",
+    "\"Grupo Desportivo e Recreativo da Bouça\"",
+    "\"Grupo Desportivo e Recreativo de Varge\"",
+    "\"Coro Misto de Mouçós\"",
+    "\"Grupo de Danças e Cantares da Lage\"",
+    "\"Amigos de Mouçós pela Senhora da Pena\""
   ],
-  "facebook_note": "As pesquisas podem encontrar páginas públicas indexadas, mas não garantem cobertura de todos os posts do Facebook. Para monitorização estável de páginas próprias, configurar a Meta Graph API e obter permissões."
+  "facebook_note": "O Google News RSS pode encontrar notícias ou páginas públicas do Facebook quando estão indexadas, mas não garante cobertura de publicações. A incorporação de um post exige o URL público. A Meta Graph API e o acesso a conteúdo de páginas de terceiros dependem das permissões e aprovações aplicáveis."
 }
