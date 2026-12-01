@@ -1,0 +1,15 @@
+{
+  "description": "Termos de pesquisa usados pelo coletor. Acrescente pesquisas específicas das aldeias e associações.",
+  "queries": [
+    "Mouçós Vila Real",
+    "Moucos Vila Real",
+    "Mouçós associação",
+    "Mouçós festa OR evento",
+    "Mouçós aldeia",
+    "Mouçós património",
+    "Mouçós Facebook",
+    "Mouçós coletividade",
+    "Mouçós junta de freguesia"
+  ],
+  "facebook_note": "As pesquisas podem encontrar páginas públicas indexadas, mas não garantem cobertura de todos os posts do Facebook. Para monitorização estável de páginas próprias, configurar a Meta Graph API e obter permissões."
+}

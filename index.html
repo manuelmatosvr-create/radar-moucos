@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14251d">
+  <meta name="description" content="Radar Mouçós — notícias, eventos e publicações sobre Mouçós e as suas aldeias.">
+  <title>Radar Mouçós</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">R</span><span>RADAR <b>MOUÇÓS</b></span></a>
+    <span class="live"><i></i> Monitorização automática</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">INFORMAÇÃO LOCAL · VILA REAL</p>
+        <h1>O que acontece<br><em>em Mouçós.</em></h1>
+        <p class="intro">Notícias, eventos, associações e publicações públicas reunidas num só lugar.</p>
+        <div class="hero-actions">
+          <button id="notifyBtn" class="button primary">Ativar notificações</button>
+          <button id="installBtn" class="button secondary" hidden>Instalar aplicação</button>
+        </div>
+        <p id="notifyStatus" class="small-status">As notificações funcionam neste dispositivo quando permitidas pelo navegador.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="hill hill-one"></div><div class="hill hill-two"></div>
+        <div class="village"><span></span><span></span><span></span><span></span></div>
+        <div class="art-label">MOUÇÓS · PORTUGAL</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong id="totalCount">—</strong><span>notícias no arquivo</span></div>
+      <div><strong id="todayCount">—</strong><span>novidades recentes</span></div>
+      <div><strong id="updatedAt">—</strong><span>última atualização</span></div>
+    </section>
+
+    <section class="toolbar">
+      <div><p class="eyebrow">RADAR DE INFORMAÇÃO</p><h2>Últimas descobertas</h2></div>
+      <button id="refreshBtn" class="button secondary">↻ Atualizar</button>
+    </section>
+    <div class="filters">
+      <input id="searchInput" type="search" placeholder="Pesquisar aldeia, associação ou assunto…" aria-label="Pesquisar">
+      <select id="categoryFilter" aria-label="Filtrar categoria">
+        <option value="">Todas as categorias</option>
+        <option>Notícia</option><option>Evento</option><option>Associação</option><option>Património</option><option>Outro</option>
+      </select>
+    </div>
+    <div id="feed" class="feed"><div class="loading">A carregar informação…</div></div>
+    <p id="emptyState" class="empty" hidden>Ainda não foram encontradas publicações. O radar continuará a pesquisar.</p>
+
+    <section class="sources">
+      <div><p class="eyebrow">FONTES</p><h2>De onde vem a informação?</h2></div>
+      <p>O radar recolhe conteúdos públicos disponíveis através de feeds RSS e pesquisas indexadas. As páginas e grupos do Facebook podem ser acompanhados apenas quando o conteúdo está publicamente acessível e os mecanismos de acesso o permitem. Não acede a grupos privados nem contorna restrições.</p>
+    </section>
+  </main>
+  <footer><span>RADAR MOUÇÓS</span><span>Informação pública · Confirma sempre na fonte original</span></footer>
+  <script src="./app.js"></script>
+</body>
+</html>
