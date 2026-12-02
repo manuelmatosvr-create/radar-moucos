@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T12:38:25.645004+00:00",
+  "updated_at": "2026-12-02T11:18:15.095489+00:00",
   "items": [
     {
       "id": "d19dd84b4a1c2242",
@@ -11,7 +11,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Lamares\" Vila Real freguesia"
+      "query": "\"Mouçós\" associação OR coletividade OR grupo"
     },
     {
       "id": "5881869e3e9982f8",
@@ -487,6 +487,18 @@
       "query": "\"Sanguinhedo\" Vila Real"
     },
     {
+      "id": "2b2eaebaa6248b86",
+      "title": "Aberto concurso para instalação de farmácia em Sanguinhedo - Vila Real - A Voz de Trás-os-Montes",
+      "summary": "Aberto concurso para instalação de farmácia em Sanguinhedo - Vila Real A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOFpSNi02TUcwWC1vcjJQdVFQZm5oTHFSMTU0MXcxNFdZaUYwRXlCcEV2cjUwb2plYlFYUXM3Y0tMX3p0eHFtV2VQdkh0NTZsQzdzWDZfTmhBSWIyUi0wcmhmZDhYWXBlbFhSdFRkUFVGYV9lNm5kUkhvbVp3QjNBN1F4ZmVndWpuaU0yNTcwTXJpQ0VvQmdUSQ?oc=5",
+      "date": "2024-03-27T07:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Sanguinhedo",
+      "relevance": "Correspondência textual local",
+      "query": "\"Sanguinhedo\" Vila Real"
+    },
+    {
       "id": "3ad21d9f34ee826a",
       "title": "União de Freguesias Mouçós Lamares vai voltar a ter farmácia - Universidade FM",
       "summary": "União de Freguesias Mouçós Lamares vai voltar a ter farmácia Universidade FM",
@@ -533,6 +545,18 @@
       "location": "Senhora da Pena",
       "relevance": "Correspondência textual local",
       "query": "\"Senhora da Pena\" Mouçós"
+    },
+    {
+      "id": "5949d014837fc645",
+      "title": "Prémio Milhão saiu em café de Sanguinhedo - A Voz de Trás-os-Montes",
+      "summary": "Prémio Milhão saiu em café de Sanguinhedo A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS3VjY19JMXVTQ2t3eV83S3JFNTNFM21zNjZvSUFfQ09aYUl0UVktWHhDMWNQRnB2ay1aUS1qbnFWTW5KemRSM1pnVjVuS1k3d2RadXB5YmpYejhLV0djR0RQd2w2bVExX2pEN2ppekw0SFFNRlJsVzNZZU1uTDY1RlFB?oc=5",
+      "date": "2024-01-01T08:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Sanguinhedo",
+      "relevance": "Correspondência textual local",
+      "query": "\"Sanguinhedo\" Vila Real"
     },
     {
       "id": "cb97f27d662bb5bf",
@@ -752,6 +776,18 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local"
+    },
+    {
+      "id": "162db007ec02ed4a",
+      "title": "Previsão meteorológica de 3 dias em Abobeleira, Vila Real, Portugal - AccuWeather",
+      "summary": "Previsão meteorológica de 3 dias em Abobeleira, Vila Real, Portugal AccuWeather",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2tqN1pQOHI4UUxvMVRyd2RZb2J5ZjVFaEprRnhrZF90ZGNiajdJVGlVSXlqSVE5MktETWV6UFB6dGhaeXhtUFdyWnBsT2hUT0hYckRCbjAzYTlzNmxEWkk0SkhBLVNsbC05NW5HcjIwWGdvTTBmbDVVQnFBUmM2Qw?oc=5",
+      "date": "2017-07-25T19:20:30+00:00",
+      "source": "AccuWeather",
+      "category": "Notícia",
+      "location": "Abobeleira",
+      "relevance": "Correspondência textual local",
+      "query": "\"Abobeleira\" Vila Real"
     },
     {
       "id": "442b913ff85c1e27",
@@ -1236,15 +1272,10 @@
     }
   ],
   "stats": {
-    "total": 70,
+    "total": 73,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 1
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Abobeleira\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
