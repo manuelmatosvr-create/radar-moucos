@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:18:15.095489+00:00",
+  "updated_at": "2026-12-03T13:50:41.678306+00:00",
   "items": [
     {
       "id": "d19dd84b4a1c2242",
@@ -11,7 +11,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" associação OR coletividade OR grupo"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "5881869e3e9982f8",
@@ -116,6 +116,18 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORHRvSmVDbEFzeDBmQjM3M0FvdkI2UG9uam1qOF8zeENNQ2g0X1BfYy12T0JzTTNTbENHcTNiMldtWC1OT0xGVWp2eU9IWEFjWVpZclZldDZoMEZFcXZnLUFpNkJvUTdJOGtzZTNncXRJdlF2Y2hYSmNFRldHb1prRzhibWN0Tm5fd2otUTZGUl9vZE03QXJGSlpJVXp0cm5WSktVeGQ5RFFpLUZSaDVFWmJFX0djWWszWHc?oc=5",
       "date": "2026-08-27T07:00:00+00:00",
       "source": "Diário de Trás-os-Montes",
+      "category": "Património",
+      "location": "Senhora da Pena",
+      "relevance": "Correspondência textual local",
+      "query": "\"Senhora da Pena\" Mouçós"
+    },
+    {
+      "id": "e4ca19b7246b3f1f",
+      "title": "Vila Real. Câmara destaca barro e andor da Senhora da Pena - Observador",
+      "summary": "Vila Real. Câmara destaca barro e andor da Senhora da Pena Observador",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVlSQ2ZMTkJHVDFjS1R0ZHJrSTRXQ1Q0QzhyMVpJNVhFazNmcE1BNllYM0pjN3JCTlVZdlhwVmlmcjVVcVkxdEpBdTVnbGZURDNWZmtWd1llcl96X1pFMmtxaW5fU0h2NDRud0hJUE05ZUR0UWdvZGFOSXpXZmdEX0xCNkVOUDhxMjh4eXlqVEs1YVltM2ptY3c2RTVsX2NJUUlOOWNmQkFJcGM?oc=5",
+      "date": "2026-08-26T07:00:00+00:00",
+      "source": "Observador",
       "category": "Património",
       "location": "Senhora da Pena",
       "relevance": "Correspondência textual local",
@@ -389,7 +401,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Senhora da Pena\" Mouçós"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "3258c75140558177",
@@ -1272,7 +1284,7 @@
     }
   ],
   "stats": {
-    "total": 73,
+    "total": 74,
     "archived_for_review": 37,
     "queries": 23,
     "failed_queries": 0
