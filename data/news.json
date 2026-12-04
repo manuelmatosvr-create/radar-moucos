@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-03T13:50:41.678306+00:00",
+  "updated_at": "2026-12-04T08:35:32.190814+00:00",
   "items": [
+    {
+      "id": "1d9964e2bdb31e55",
+      "title": "Acidente no IP4 junto ao nó de Mouçós faz três feridos - Diário de Trás-os-Montes",
+      "summary": "Acidente no IP4 junto ao nó de Mouçós faz três feridos Diário de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcUlab0hFejVRendjaVFSQjQ4NEhGMjBNT1ozb1FodlFIRWZkX1piVHpRZXJEaGZaMjlQU1NwMFJBeXJxcE9PVWtMTktlbjVsTmtXbEdMR19pUW1ZdjZZZVJKQjV2RGR6c19Qc0J2ak5BUXNELUVrcTFvMUFyTjEtLUdDck5FNVNwX1NqUkJFbFQtQ1c1bFlNMzNHa052aS0y?oc=5",
+      "date": "2026-12-03T21:38:57+00:00",
+      "source": "Diário de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós",
+      "relevance": "Correspondência textual local",
+      "query": "\"Mouçós\" Vila Real"
+    },
+    {
+      "id": "89c3d120638ad838",
+      "title": "Acidente de viação causa 3 feridos em Mouçós - A Voz de Trás-os-Montes",
+      "summary": "Acidente de viação causa 3 feridos em Mouçós A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTlBMX0RoU0FKekZzand4V0VoZnZFNm9ZdzRYcWNJczZwVk5OUjVSNThYWUJOdm1ZbGNiVU8xdElnM0JlVFFXMlkwRWI2Nk0tSHdMbnhoNDlodWVZSkY3LTgwQ1ZRZkk2N28tNGVHQ3R6WkxfdTFLTkJka1pveHpoVExmZ2Zvek44V2hRYjJENA?oc=5",
+      "date": "2026-12-03T14:16:55+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós",
+      "relevance": "Correspondência textual local",
+      "query": "\"Mouçós\" Vila Real"
+    },
     {
       "id": "d19dd84b4a1c2242",
       "title": "Mouçós e Lamares critica Orçamento do Estado para 2027 e apoia protesto das freguesias - SAPO",
@@ -332,6 +356,18 @@
       "query": "\"Senhora da Pena\" Mouçós"
     },
     {
+      "id": "2bb187e2021712fb",
+      "title": "Andor da Senhora da Pena em consulta pública para inscrição como Património Imaterial - Diário de Trás-os-Montes",
+      "summary": "Andor da Senhora da Pena em consulta pública para inscrição como Património Imaterial Diário de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZWhKNTg5XzRnYnlNN2lNSlhVVWxXdXkyREY1X2g2YjkyVkhvcDBmSHZzNVJYRlNvNlJKZlJGM2NSQlpfRExNMHNGXzZIUWpOVWpsTmtaY2JVME1Fcnd4U01lR2kxZzY3ZzBfa2Z4dUpIbFkxc1NTaW1jT2JWZDQ4UmxQNklrcHBpRHh0aVNUZ2RoWUtEUU5oQlRCclV2X3dWWldUdFFTMGxfSUYxQTI4VlZjRDZkcVFKWDk0Y2RjOEw5MVU1THFCay1R?oc=5",
+      "date": "2026-02-03T08:00:00+00:00",
+      "source": "Diário de Trás-os-Montes",
+      "category": "Património",
+      "location": "Senhora da Pena",
+      "relevance": "Correspondência textual local",
+      "query": "\"Senhora da Pena\" Mouçós"
+    },
+    {
       "id": "3e609fb8233e24e9",
       "title": "Espaço Cidadão de Mouçós entre os melhores do país - A Voz de Trás-os-Montes",
       "summary": "Espaço Cidadão de Mouçós entre os melhores do país A Voz de Trás-os-Montes",
@@ -401,7 +437,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "3258c75140558177",
@@ -1284,10 +1320,15 @@
     }
   ],
   "stats": {
-    "total": 74,
+    "total": 77,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 0
+    "failed_queries": 1
   },
-  "failures": []
+  "failures": [
+    {
+      "query": "\"Grupo de Bombos Os Bartolomeus\"",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
