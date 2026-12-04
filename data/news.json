@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:35:32.190814+00:00",
+  "updated_at": "2026-12-04T17:26:34.322896+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -626,6 +626,18 @@
       "source": "A Voz de Trás-os-Montes",
       "category": "Evento",
       "location": "Senhora da Pena",
+      "relevance": "Correspondência textual local",
+      "query": "\"Senhora da Pena\" Mouçós"
+    },
+    {
+      "id": "ca6fc156efe7cf6a",
+      "title": "A última tremoceira de Mouçós - A Voz de Trás-os-Montes",
+      "summary": "A última tremoceira de Mouçós A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDMmpBeGcxems0dnY5TEtlVFBnd2I4UDdRb1FEQXMyTC1aMWxMWXF5cXItc19zekxsRVZXbktzZlFpLXc4S2NPcWwyXzhwdXhPUUpld2dKWUhsS1FqcWdObUoxMTZWRVY5WWlHbXFORTNldw?oc=5",
+      "date": "2023-07-12T07:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós",
       "relevance": "Correspondência textual local",
       "query": "\"Senhora da Pena\" Mouçós"
     },
@@ -1320,15 +1332,10 @@
     }
   ],
   "stats": {
-    "total": 77,
+    "total": 78,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 1
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Grupo de Bombos Os Bartolomeus\"",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
