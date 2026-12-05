@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:25:15.837929+00:00",
+  "updated_at": "2026-12-05T17:29:32.568257+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -377,7 +377,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Moucos\" Vila Real"
     },
     {
       "id": "a01d4fca5857daa3",
@@ -556,7 +556,7 @@
       "category": "Notícia",
       "location": "Sanguinhedo",
       "relevance": "Correspondência textual local",
-      "query": "\"Sanguinhedo\" Vila Real"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "3ad21d9f34ee826a",
