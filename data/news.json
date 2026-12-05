@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:26:34.322896+00:00",
+  "updated_at": "2026-12-05T00:10:59.202118+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -437,7 +437,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Lamares\" Vila Real freguesia"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "3258c75140558177",
@@ -470,6 +470,18 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdXc5bXVwQTF4ZHZjekRUR29DWXN4Y2ktRUQ2YVNrbm4yaWluS3dQWnpqaHVHRWdMTmVWM3BiSi1VaGlXVExTQWJHanBJNXdlcnlDOXBOb0hQbUl0b0s2blJ1TUZTa2hDWkd0eGtGbldBZkNNUGY2NXFZeDNVaGNGSDhhQQ?oc=5",
       "date": "2025-02-28T08:00:00+00:00",
       "source": "Diário As Beiras",
+      "category": "Notícia",
+      "location": "Mouçós",
+      "relevance": "Correspondência textual local",
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+    },
+    {
+      "id": "d989c64faeeb85b1",
+      "title": "Elevação de Mouçós a vila aprovada na Assembleia da República - A Voz de Trás-os-Montes",
+      "summary": "Elevação de Mouçós a vila aprovada na Assembleia da República A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObGRhcUJKdjZ4RTNUVF9vNGUtWTFGeEZma05vYkxwc3AxS2poSTJHSkhGUVBTVFFZM0lETXBldWprTXpSal9yaGNXdGR5TkNiOS1pc0hxYU9hcmd4QkZFejFmR3ZvOXhHcHMtU2pVanMxekpNZ1RDLWFZdUFQRjBramtlMHp1MkpLdUthNTlkLXVkUWFmZXVjcGszbWE?oc=5",
+      "date": "2025-02-28T08:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
@@ -544,7 +556,7 @@
       "category": "Notícia",
       "location": "Sanguinhedo",
       "relevance": "Correspondência textual local",
-      "query": "\"Sanguinhedo\" Vila Real"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "3ad21d9f34ee826a",
@@ -871,7 +883,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Moucos\" Vila Real"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "3067fe324fa6e3c7",
@@ -1332,7 +1344,7 @@
     }
   ],
   "stats": {
-    "total": 78,
+    "total": 79,
     "archived_for_review": 37,
     "queries": 23,
     "failed_queries": 0
