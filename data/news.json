@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:55:34.635671+00:00",
+  "updated_at": "2026-12-06T21:49:00.544847+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -437,7 +437,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Senhora da Pena\" Mouçós"
     },
     {
       "id": "3258c75140558177",
@@ -461,7 +461,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Moucos\" Vila Real"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "c4522ef5fae29208",
@@ -556,7 +556,7 @@
       "category": "Notícia",
       "location": "Sanguinhedo",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Sanguinhedo\" Vila Real"
     },
     {
       "id": "3ad21d9f34ee826a",
