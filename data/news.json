@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:11:15.486465+00:00",
+  "updated_at": "2026-12-08T03:47:31.910906+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -630,6 +630,18 @@
       "relevance": "Correspondência textual local"
     },
     {
+      "id": "3e4e5ad6dcc74b2f",
+      "title": "Proposta do PSD para celebração do foral de Sanguinhedo aceite em Assembleia de Freguesia - A Voz de Trás-os-Montes",
+      "summary": "Proposta do PSD para celebração do foral de Sanguinhedo aceite em Assembleia de Freguesia A Voz de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTk9zTUVQN2tKaUFsS0dCWHlLdDc4WHpxV25rRHhpdXMzSWY5aGE1bHRwSk1RYzM0dUhqOFdMZEh2QTN0UkdpNGZtMkR3N0NXQ2JoaGZDZEctRUZONzdyaDd1bG16Tmx1bFIxeUV2VXRsR0NsckFLNGFZQ3lxcllMQng1TGkwNUhRS2ZkYnFyNkFOS3VZWUk1blNNS2J0U2FzTEF3NVV1X1BySkw1bFhqbW5GQVIxeXNtQnRJY0dpb2JHZw?oc=5",
+      "date": "2023-09-27T07:00:00+00:00",
+      "source": "A Voz de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Sanguinhedo",
+      "relevance": "Correspondência textual local",
+      "query": "\"Sanguinhedo\" Vila Real"
+    },
+    {
       "id": "9c38a67246871301",
       "title": "Festa da Senhora da Pena com programação “recheada” - A Voz de Trás-os-Montes",
       "summary": "Festa da Senhora da Pena com programação “recheada” A Voz de Trás-os-Montes",
@@ -746,7 +758,7 @@
       "category": "Património",
       "location": "Senhora da Pena",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" junta OR freguesia OR obras"
+      "query": "\"Senhora da Pena\" Mouçós"
     },
     {
       "id": "08ee6ffd7301fe88",
@@ -1344,26 +1356,14 @@
     }
   ],
   "stats": {
-    "total": 79,
+    "total": 80,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 4
+    "failed_queries": 1
   },
   "failures": [
     {
-      "query": "\"Mouçós\" património OR história OR tradição",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Abobeleira\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "query": "\"Lage\" \"Mouçós\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Amigos de Mouçós pela Senhora da Pena\"",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ]
