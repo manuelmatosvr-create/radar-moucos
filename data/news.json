@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:47:31.910906+00:00",
+  "updated_at": "2026-12-08T15:29:34.312678+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -1359,12 +1359,100 @@
     "total": 80,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 1
+    "failed_queries": 23
   },
   "failures": [
     {
+      "query": "\"Mouçós\" Vila Real",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Moucos\" Vila Real",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Mouçós\" associação OR coletividade OR grupo",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Mouçós\" festa OR romaria OR arraial OR evento",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Mouçós\" património OR história OR tradição",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Mouçós\" junta OR freguesia OR obras",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Abobeleira\" Vila Real",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Sanguinhedo\" Vila Real",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
       "query": "\"Lage\" \"Mouçós\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Bouça\" \"Mouçós\" Vila Real",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Varge\" \"Mouçós\" Vila Real",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Lamares\" Vila Real freguesia",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Mouçós\" escola OR EB1 OR atividade",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Senhora da Pena\" Mouçós",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Banda de Música de Sanguinhedo\"",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Associação Desportiva e Cultural de Sanguinhedo\"",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Grupo de Bombos Águias da Lage\"",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Grupo de Bombos Os Bartolomeus\"",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Grupo Desportivo e Recreativo da Bouça\"",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Grupo Desportivo e Recreativo de Varge\"",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Coro Misto de Mouçós\"",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Grupo de Danças e Cantares da Lage\"",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "query": "\"Amigos de Mouçós pela Senhora da Pena\"",
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ]
 }
