@@ -1,78 +1,141 @@
 <!doctype html>
 <html lang="pt-PT">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#14251d">
-  <meta name="description" content="Radar Mouçós — notícias, eventos e publicações sobre Mouçós e as suas aldeias.">
-  <title>Radar Mouçós</title>
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17251e">
+<meta name="description" content="Radar Mouçós — notícias, eventos e informação pública das 23 localidades.">
+<title>Radar Mouçós | Informação local</title>
+<style>
+:root{--bg:#f4f3ed;--paper:#fffefa;--ink:#1d2b23;--muted:#69766d;--green:#244b37;--line:#e1e4dc;--gold:#c89a50;--red:#a94436}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:#17251e;color:#fff;padding:17px max(22px,calc((100% - 1180px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:800;letter-spacing:.13em}.brand span{color:#d8b477}.live{font-size:12px;color:#c9d6cb}.live i{display:inline-block;width:8px;height:8px;background:#70c18a;border-radius:50%;margin-right:7px}
+main{max-width:1180px;margin:auto;padding:28px 22px 60px}
+.hero{background:#213d2e;color:white;border-radius:20px;padding:34px;display:grid;grid-template-columns:1.15fr .85fr;gap:24px;overflow:hidden;position:relative}
+.eyebrow{font-size:11px;letter-spacing:.18em;font-weight:800;color:#b9c9b9;margin:0 0 10px}
+h1{font:500 clamp(38px,6vw,64px)/1.02 Georgia,serif;margin:0 0 15px}h1 em{color:#e1c18a;font-weight:400}.intro{color:#d9e1d9;max-width:530px}
+.heroArt{min-height:180px;position:relative;overflow:hidden;border-radius:14px;background:linear-gradient(160deg,#b6c4b1,#e1c28d)}
+.sun{position:absolute;width:76px;height:76px;border-radius:50%;background:#f6e2b4;right:22%;top:20px}
+.hill{position:absolute;width:120%;height:130px;border-radius:50% 50% 0 0;bottom:-45px;left:-10%;background:#4f7055;transform:rotate(-8deg)}
+.hill.two{background:#314f3b;bottom:-75px;left:20%;transform:rotate(8deg)}
+.village{position:absolute;bottom:40px;left:22%;display:flex;gap:9px;align-items:end}
+.house{width:37px;height:34px;background:#e9dfc8;position:relative}.house:before{content:"";position:absolute;left:-5px;top:-15px;border-left:23px solid transparent;border-right:23px solid transparent;border-bottom:17px solid #814e3b}
+.artLabel{position:absolute;bottom:13px;right:16px;color:white;font-size:10px;letter-spacing:.18em;font-weight:800}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:9px;padding:10px 15px;font-weight:700}
+.primary{background:#e2c18a;color:#1c2a21}.secondary{background:#fff;color:#23372b;border:1px solid var(--line)}.dark{background:var(--green);color:white}
+.status{font-size:12px;color:#cbd8cc;margin-top:10px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:17px 0}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px}.stat strong{display:block;font:600 25px Georgia,serif}.stat span{font-size:12px;color:var(--muted)}
+.toolbar{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:32px 0 14px}
+h2{font:500 28px Georgia,serif;margin:0}.toolbar .eyebrow{color:#758276}
+.tabs{display:flex;gap:7px;overflow:auto;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.tab{white-space:nowrap;background:transparent;color:#536258;border:1px solid transparent}.tab.active{background:#e5eadf;color:#1f432f;border-color:#cdd8c9}
+.tab small{opacity:.7;margin-left:5px}
+.filters{display:grid;grid-template-columns:1fr 210px;gap:10px;margin:16px 0}
+input,select{width:100%;border:1px solid var(--line);border-radius:9px;padding:12px;background:var(--paper);color:var(--ink)}
+.villages{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px;margin:16px 0}
+.village{background:var(--paper);border:1px solid var(--line);color:var(--ink);text-align:left;padding:13px}
+.village.selected{border-color:var(--green);background:#e8eee6}.village small{display:block;color:var(--muted);font-weight:400}
+.feed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px;min-width:0}
+.meta{display:flex;justify-content:space-between;gap:10px;font-size:11px;color:var(--muted)}
+.tag{background:#edf0e9;color:#3c5a43;padding:3px 8px;border-radius:30px;font-weight:800}
+.card h3{font:600 19px/1.25 Georgia,serif;margin:12px 0 8px}.card p{font-size:13px;color:#59675d;margin:0 0 13px}
+.source{font-size:11px;color:var(--muted);display:block;margin-bottom:10px}.card a{font-size:11px;font-weight:800;color:#315d42;text-decoration:none;letter-spacing:.06em}
+.notice,.empty{background:#fff8e9;border:1px solid #ead8b6;padding:14px;border-radius:10px;color:#665331;font-size:13px;margin:14px 0}
+.empty{background:var(--paper);border-color:var(--line);color:var(--muted);text-align:center}
+.sources{border-top:1px solid var(--line);margin-top:42px;padding-top:22px;display:grid;grid-template-columns:230px 1fr;gap:20px}.sources p{font-size:13px;color:var(--muted);margin:0}
+footer{background:#17251e;color:#c6d0c8;padding:22px max(22px,calc((100% - 1180px)/2));font-size:11px;display:flex;justify-content:space-between;gap:12px}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:25px}.heroArt{min-height:145px}.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}.feed{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.sources{grid-template-columns:1fr}.toolbar{align-items:center}}
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="./"><span class="brand-mark">R</span><span>RADAR <b>MOUÇÓS</b></span></a>
-    <span class="live"><i></i> Monitorização automática</span>
-  </header>
-  <main>
-    <section class="hero">
-      <div>
-        <p class="eyebrow">INFORMAÇÃO LOCAL · VILA REAL</p>
-        <h1>O que acontece<br><em>em Mouçós.</em></h1>
-        <p class="intro">Notícias, eventos, associações e publicações públicas reunidas num só lugar.</p>
-        <div class="hero-actions">
-          <button id="notifyBtn" class="button primary">Ativar notificações</button>
-          <button id="installBtn" class="button secondary" hidden>Instalar aplicação</button>
-        </div>
-        <p id="notifyStatus" class="small-status">As notificações funcionam neste dispositivo quando permitidas pelo navegador.</p>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="sun"></div><div class="hill hill-one"></div><div class="hill hill-two"></div>
-        <div class="village"><span></span><span></span><span></span><span></span></div>
-        <div class="art-label">MOUÇÓS · PORTUGAL</div>
-      </div>
-    </section>
-
-    <section class="stats">
-      <div><strong id="totalCount">—</strong><span>notícias no arquivo</span></div>
-      <div><strong id="todayCount">—</strong><span>novidades recentes</span></div>
-      <div><strong id="updatedAt">—</strong><span>última atualização</span></div>
-    </section>
-
-    <section class="toolbar">
-      <div><p class="eyebrow">RADAR DE INFORMAÇÃO</p><h2 id="sectionTitle">Últimas descobertas</h2></div>
-      <button id="refreshBtn" class="button secondary">↻ Atualizar</button>
-    </section>
-
-    <nav class="section-tabs" role="tablist" aria-label="Secções do Radar Mouçós">
-      <button class="section-tab active" role="tab" aria-selected="true" data-tab="noticias">Notícias <span id="countNoticias">0</span></button>
-      <button class="section-tab" role="tab" aria-selected="false" data-tab="eventos">Eventos <span id="countEventos">0</span></button>
-      <button class="section-tab" role="tab" aria-selected="false" data-tab="facebook">Facebook <span id="countFacebook">0</span></button>
-      <button class="section-tab" role="tab" aria-selected="false" data-tab="associacoes">Associações <span id="countAssociacoes">0</span></button>
-      <button class="section-tab" role="tab" aria-selected="false" data-tab="aldeias">Aldeias</button>
-    </nav>
-
-    <div id="tabMessage" class="tab-message" hidden></div>
-    <div id="villageGrid" class="village-grid" hidden></div>
-
-    <div class="filters">
-      <input id="searchInput" type="search" placeholder="Pesquisar aldeia, associação ou assunto…" aria-label="Pesquisar">
-      <select id="categoryFilter" aria-label="Filtrar categoria">
-        <option value="">Todas as categorias</option>
-        <option>Notícia</option><option>Evento</option><option>Associação</option><option>Património</option><option>Outro</option>
-      </select>
-    </div>
-    <div id="feed" class="feed"><div class="loading">A carregar informação…</div></div>
-    <p id="emptyState" class="empty" hidden>Ainda não foram encontradas publicações nesta secção.</p>
-
-    <section class="sources">
-      <div><p class="eyebrow">FONTES</p><h2>De onde vem a informação?</h2></div>
-      <p>O radar recolhe conteúdos públicos disponíveis através de feeds RSS e pesquisas indexadas. As publicações Facebook aqui indicadas são ligações públicas adicionadas à lista do Radar; a sua incorporação depende das definições de visibilidade e do carregamento do Facebook. Não acede a grupos privados nem contorna restrições.</p>
-    </section>
-  </main>
-  <footer><span>RADAR MOUÇÓS</span><span>Informação pública · Confirma sempre na fonte original</span></footer>
-  <script src="./app.js"></script>
-  <script src="./facebook-posts.js"></script>
-</body>
-</html>
+<header><div class="brand">RADAR <span>MOUÇÓS</span></div><div class="live"><i></i>RADAR DE INFORMAÇÃO LOCAL</div></header>
+<main>
+<section class="hero">
+ <div><p class="eyebrow">INFORMAÇÃO LOCAL · VILA REAL</p><h1>O que acontece<br><em>em Mouçós.</em></h1>
+ <p class="intro">Notícias, eventos, associações, avisos e referências públicas das 23 localidades reunidos num só painel.</p>
+ <div class="actions"><button class="primary" id="notify">Ativar notificações</button><button class="secondary" id="refresh">↻ Atualizar painel</button></div>
+ <div class="status" id="status">A preparar ligação ao arquivo de notícias…</div></div>
+ <div class="heroArt" aria-hidden="true"><div class="sun"></div><div class="hill"></div><div class="hill two"></div><div class="village"><span class="house"></span><span class="house"></span><span class="house"></span></div><div class="artLabel">MOUÇÓS · PORTUGAL</div></div>
+</section>
+<section class="stats"><div class="stat"><strong id="total">—</strong><span>registos no arquivo</span></div><div class="stat"><strong id="recent">—</strong><span>publicados nos últimos 7 dias</span></div><div class="stat"><strong id="updated">—</strong><span>última recolha</span></div></section>
+<div class="toolbar"><div><p class="eyebrow">RADAR DE INFORMAÇÃO</p><h2 id="heading">Últimas descobertas</h2></div></div>
+<nav class="tabs" aria-label="Secções">
+<button class="tab active" data-tab="all">Tudo <small id="n-all">0</small></button>
+<button class="tab" data-tab="noticias">Notícias <small id="n-noticias">0</small></button>
+<button class="tab" data-tab="eventos">Eventos <small id="n-eventos">0</small></button>
+<button class="tab" data-tab="associacoes">Associações <small id="n-associacoes">0</small></button>
+<button class="tab" data-tab="aldeias">Aldeias</button>
+</nav>
+<div class="filters"><input id="search" type="search" placeholder="Pesquisar aldeia, associação ou assunto…"><select id="category"><option value="">Todas as categorias</option><option>Notícia</option><option>Evento</option><option>Associação</option><option>Património</option></select></div>
+<div class="villages" id="villages" hidden></div>
+<div class="notice" id="notice">O painel apresenta dados do ficheiro <strong>data/news.json</strong>. Para receber notícias novas automaticamente, o projeto tem de estar publicado e o workflow de recolha do GitHub Actions ativo.</div>
+<div class="feed" id="feed"></div><div class="empty" id="empty" hidden>Não foram encontrados resultados para estes filtros.</div>
+<section class="sources"><div><p class="eyebrow">FONTES E LIMITAÇÕES</p><h2>Informação com origem</h2></div><p>O radar recolhe resultados públicos através de pesquisas RSS e conteúdos indexados. Cada registo inclui uma ligação à publicação original. A pesquisa não garante cobertura de todas as notícias ou eventos. Não acede a grupos privados nem contorna restrições do Facebook. Confirma sempre datas, locais e detalhes junto da fonte original.</p></section>
+</main>
+<footer><strong>RADAR MOUÇÓS</strong><span>Informação pública · Projeto comunitário</span></footer>
+<script>
+const villages=["Abobeleira","Alfarves","Alvites","Bouça","Bouça da Raposa","Sigarrosa","Compra","Estação","Feitais","Jorjais","Lagares","Lage","Magarelos","Merouços","Mouçós","Pena de Amigo","Piscais","Ponte","Sanguinhedo","Santa Baía","Sequeiros","Tojais","Varge"];
+let records=[],tab="all",village="";
+const $=s=>document.querySelector(s);
+const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("pt-PT");
+const date=s=>{if(!s)return "Data não indicada";const d=new Date(s);return isNaN(d)?"Data não indicada":d.toLocaleDateString("pt-PT",{day:"2-digit",month:"short",year:"numeric"})};
+function makeCard(x){
+ const a=document.createElement("article");a.className="card";
+ const meta=document.createElement("div");meta.className="meta";
+ const tag=document.createElement("span");tag.className="tag";tag.textContent=x.category||"Notícia";
+ const dt=document.createElement("span");dt.textContent=date(x.date);meta.append(tag,dt);
+ const h=document.createElement("h3");h.textContent=x.title||"Publicação sem título";
+ const p=document.createElement("p");p.textContent=x.summary||"Consulta a fonte original para mais informação.";
+ const src=document.createElement("small");src.className="source";src.textContent=[x.location,x.source].filter(Boolean).join(" · ");
+ const link=document.createElement("a");link.href=x.url||"#";link.target="_blank";link.rel="noopener noreferrer";link.textContent="CONSULTAR FONTE ↗";
+ a.append(meta,h,p,src,link);return a;
+}
+function matchesTab(x){
+ const t=norm([x.title,x.summary,x.source,x.location].join(" "));
+ if(tab==="noticias")return ["Notícia","Património"].includes(x.category);
+ if(tab==="eventos")return x.category==="Evento";
+ if(tab==="associacoes")return x.category==="Associação"||/associacao|coletividade|banda|bombos|coro|grupo desportivo/.test(t);
+ if(tab==="aldeias")return !village||t.includes(norm(village));
+ return true;
+}
+function render(){
+ const q=norm($("#search").value),cat=$("#category").value;
+ const found=records.filter(x=>matchesTab(x)&&(!cat||x.category===cat)&&(!q||norm([x.title,x.summary,x.source,x.location].join(" ")).includes(q)));
+ $("#feed").replaceChildren(...found.map(makeCard));$("#empty").hidden=found.length>0;
+ $("#villages").hidden=tab!=="aldeias";
+ if(tab==="aldeias"){
+  $("#villages").replaceChildren(...villages.map(v=>{
+   const b=document.createElement("button");b.className="village"+(village===v?" selected":"");b.innerHTML="<strong></strong><small></small>";
+   b.querySelector("strong").textContent=v;b.querySelector("small").textContent=records.filter(x=>norm([x.title,x.summary,x.location].join(" ")).includes(norm(v))).length+" registos";
+   b.onclick=()=>{village=village===v?"":v;render()};return b;
+  }));
+ }
+ $("#heading").textContent=({all:"Todas as publicações",noticias:"Notícias",eventos:"Eventos",associacoes:"Associações",aldeias:"Acompanhar por aldeia"})[tab];
+}
+async function load(){
+ $("#status").textContent="A atualizar informação…";
+ try{
+  const r=await fetch("./data/news.json?ts="+Date.now(),{cache:"no-store"});
+  if(!r.ok)throw Error("Arquivo de notícias ainda não disponível");
+  const d=await r.json();records=Array.isArray(d.items)?d.items:[];
+  $("#total").textContent=records.length;
+  $("#recent").textContent=records.filter(x=>x.date&&Date.now()-new Date(x.date).getTime()<7*86400000).length;
+  $("#updated").textContent=d.updated_at?new Date(d.updated_at).toLocaleString("pt-PT"):"—";
+  $("#n-all").textContent=records.length;
+  $("#n-noticias").textContent=records.filter(x=>["Notícia","Património"].includes(x.category)).length;
+  $("#n-eventos").textContent=records.filter(x=>x.category==="Evento").length;
+  $("#n-associacoes").textContent=records.filter(x=>x.category==="Associação").length;
+  $("#status").textContent="Painel atualizado. A última recolha foi feita pelo serviço automático.";
+  $("#notice").hidden=records.length>0;render();
+ }catch(e){$("#status").textContent="Não foi possível carregar data/news.json. Publica o projeto com o respetivo arquivo de dados.";$("#notice").hidden=false;$("#total").textContent="0";$("#recent").textContent="0";$("#updated").textContent="—";$("#feed").replaceChildren();$("#empty").hidden=false;}
+}
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));tab=b.dataset.tab;village="";render()}));
+$("#search").addEventListener("input",render);$("#category").addEventListener("change",render);$("#refresh").addEventListener("click",load);
+$("#notify").addEventListener("click",async()=>{if(!("Notification"in window)){ $("#status").textContent="Este navegador não suporta notificações.";return;}const p=await Notification.requestPermission();$("#status").textContent=p==="granted"?"Notificações autorizadas neste dispositivo.":"As notificações não foram autorizadas.";});
+load();setInterval(load,5*60*1000);
+</script>
+</body></html>
