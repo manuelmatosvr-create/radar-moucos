@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:27:32.990019+00:00",
+  "updated_at": "2026-12-09T13:36:30.845968+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -389,7 +389,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Bouça\" \"Mouçós\" Vila Real"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "bf7fd3a692797c89",
@@ -449,7 +449,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" junta OR freguesia OR obras"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "68260cd0121eff55",
@@ -568,7 +568,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" Vila Real"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "c4d61b88575f3113",
@@ -735,7 +735,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" junta OR freguesia OR obras"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "005ced1ad7170546",
@@ -1359,12 +1359,7 @@
     "total": 80,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 1
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Lamares\" Vila Real freguesia",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
