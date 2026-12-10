@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:36:30.845968+00:00",
+  "updated_at": "2026-12-10T04:38:15.172152+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -92,6 +92,18 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQek5vMFlxTW5jNVBfbE4wa3ZVTm5uZnZqYnFqYXNWaGg2dTc0YWQ0VDdXYnA2YUs0bHBGYlY0MHZ4V2xtT0Zuc2s5MF9oUGpwU0ljVC04LVVGRXA1TG1acjRDQ0hWVTczdU95RlVRUlNJTkNvM0tnOTZuclJ4ZzVYVG1IeG5BaDI5d3d4bGx0ejRIY3Jza3E3QkRpMVlFdVJ3eDdpYW05dGs2aGNobnFmQnBqbFJ5SmNKdFF6X3Rn?oc=5",
       "date": "2026-09-13T07:00:00+00:00",
       "source": "TVI",
+      "category": "Evento",
+      "location": "Senhora da Pena",
+      "relevance": "Correspondência textual local",
+      "query": "\"Senhora da Pena\" Mouçós"
+    },
+    {
+      "id": "fedf879b43355d48",
+      "title": "Andor gigante é a grande atração da Romaria da Senhora da Pena - TVI Player",
+      "summary": "Andor gigante é a grande atração da Romaria da Senhora da Pena TVI Player",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1JkdjdNMHlEXy02ODRvRUw1Mk1Hb0xwdmxGY3JCYnprMUNkckJlVEpOcC1TajR4UloxUTR3S0E3WHB3WDdrRmxITFdFMGR2ZkxsQVUyamdlMnNUOHpVcGJOaEc0SjhpUml6REpOUHRmc2dLV21QRzBuVFJ4SmlxOUFJem5BWVNMdEhLNFdQSFFfc3VKNWNJQ0d5Sy02ZkFoaXAyMXJydWc?oc=5",
+      "date": "2026-09-13T07:00:00+00:00",
+      "source": "TVI Player",
       "category": "Evento",
       "location": "Senhora da Pena",
       "relevance": "Correspondência textual local",
@@ -1356,7 +1368,7 @@
     }
   ],
   "stats": {
-    "total": 80,
+    "total": 81,
     "archived_for_review": 37,
     "queries": 23,
     "failed_queries": 0
