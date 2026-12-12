@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:54:08.101443+00:00",
+  "updated_at": "2026-12-12T04:08:58.051908+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -1371,12 +1371,7 @@
     "total": 81,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 1
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Amigos de Mouçós pela Senhora da Pena\"",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
