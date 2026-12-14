@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:07:54.443791+00:00",
+  "updated_at": "2026-12-14T14:53:20.832113+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -711,7 +711,7 @@
       "category": "Associação",
       "location": "Varge (associação)",
       "relevance": "Correspondência textual local",
-      "query": "\"Grupo Desportivo e Recreativo de Varge\""
+      "query": "\"Mouçós\" associação OR coletividade OR grupo"
     },
     {
       "id": "1fd7b41b55770216",
@@ -907,7 +907,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Moucos\" Vila Real"
     },
     {
       "id": "3067fe324fa6e3c7",
@@ -917,6 +917,18 @@
       "date": "2015-09-13T07:00:00+00:00",
       "source": "Observador",
       "category": "Evento",
+      "location": "Senhora da Pena",
+      "relevance": "Correspondência textual local",
+      "query": "\"Senhora da Pena\" Mouçós"
+    },
+    {
+      "id": "ff45479e32efb01c",
+      "title": "Procissão da Senhora da Pena mantém-se mas só com andores mais pequenos - RTP",
+      "summary": "Procissão da Senhora da Pena mantém-se mas só com andores mais pequenos RTP",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmJxT2g2ZmFwREVaOHFINUJRMUxDY1ZMc0FIUjZfQUlHV291X1ZkeTg1WFNoT3REaHVvYXlGa2FwdGpBTEp4OWhwaFkxek1UWW14Nk8tVDlUMjUySXM1Zy1zTUJmZHNfNkFQMnhUUm1MZlNqakZTa1JmLS1LakNuUHM1WDktUWY0U1pLRDJKb09VOHFHaVFPRExTSE5pajJEWndOTU11U0lQQy1EVk9rM0N3?oc=5",
+      "date": "2015-09-13T07:00:00+00:00",
+      "source": "RTP",
+      "category": "Património",
       "location": "Senhora da Pena",
       "relevance": "Correspondência textual local",
       "query": "\"Senhora da Pena\" Mouçós"
@@ -1368,18 +1380,26 @@
     }
   ],
   "stats": {
-    "total": 81,
+    "total": 82,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 2
+    "failed_queries": 4
   },
   "failures": [
     {
-      "query": "\"Mouçós\" património OR história OR tradição",
+      "query": "\"Sanguinhedo\" Vila Real",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "query": "\"Mouçós\" junta OR freguesia OR obras",
+      "query": "\"Varge\" \"Mouçós\" Vila Real",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Grupo Desportivo e Recreativo de Varge\"",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Coro Misto de Mouçós\"",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ]
