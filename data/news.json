@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:33:35.637365+00:00",
+  "updated_at": "2026-12-14T00:07:54.443791+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -1371,7 +1371,16 @@
     "total": 81,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 0
+    "failed_queries": 2
   },
-  "failures": []
+  "failures": [
+    {
+      "query": "\"Mouçós\" património OR história OR tradição",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Mouçós\" junta OR freguesia OR obras",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
