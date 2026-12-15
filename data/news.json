@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:53:20.832113+00:00",
+  "updated_at": "2026-12-15T11:58:57.967748+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -711,7 +711,7 @@
       "category": "Associação",
       "location": "Varge (associação)",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" associação OR coletividade OR grupo"
+      "query": "\"Grupo Desportivo e Recreativo de Varge\""
     },
     {
       "id": "1fd7b41b55770216",
@@ -907,7 +907,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Moucos\" Vila Real"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "3067fe324fa6e3c7",
@@ -1383,24 +1383,7 @@
     "total": 82,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 4
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Sanguinhedo\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Varge\" \"Mouçós\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Grupo Desportivo e Recreativo de Varge\"",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Coro Misto de Mouçós\"",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
