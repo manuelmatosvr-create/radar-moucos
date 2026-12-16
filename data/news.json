@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:53:27.368963+00:00",
+  "updated_at": "2026-12-16T17:05:03.362789+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -23,7 +23,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" Vila Real"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "d19dd84b4a1c2242",
@@ -35,7 +35,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" associação OR coletividade OR grupo"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "5881869e3e9982f8",
@@ -401,7 +401,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Bouça\" \"Mouçós\" Vila Real"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "bf7fd3a692797c89",
@@ -461,7 +461,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" junta OR freguesia OR obras"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "68260cd0121eff55",
@@ -747,7 +747,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" junta OR freguesia OR obras"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "005ced1ad7170546",
@@ -1395,28 +1395,7 @@
     "total": 83,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 5
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Abobeleira\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Sanguinhedo\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Lage\" \"Mouçós\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Varge\" \"Mouçós\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Lamares\" Vila Real freguesia",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
