@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:05:03.362789+00:00",
+  "updated_at": "2026-12-16T23:26:10.278957+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -23,7 +23,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Mouçós\" Vila Real"
     },
     {
       "id": "d19dd84b4a1c2242",
@@ -35,7 +35,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Lamares\" Vila Real freguesia"
+      "query": "\"Mouçós\" Vila Real"
     },
     {
       "id": "5881869e3e9982f8",
@@ -662,6 +662,18 @@
       "source": "A Voz de Trás-os-Montes",
       "category": "Evento",
       "location": "Senhora da Pena",
+      "relevance": "Correspondência textual local",
+      "query": "\"Senhora da Pena\" Mouçós"
+    },
+    {
+      "id": "25f887a2ac553272",
+      "title": "Romaria de Nossa Senhora da Pena em Mouçós (Vila Real) - Festas e Romarias em Portugal",
+      "summary": "Romaria de Nossa Senhora da Pena em Mouçós (Vila Real) Festas e Romarias em Portugal",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRTZiaFEzWWdERi1ZSWRUSXFxcm4yMDFGZS1OWXFmMmxVZkZWNzRqRDhiNUlwOXhxbzBHczB5WHBnc0hnOW96ZWdOSXRnN0s2QUU0X1Zhb0dSeVBGYXU0SEdDNll6aUFZNjZwaGxGQVZUeWktM2Z6UmNFYXZEampzTUZkQW9oN21MV1lCQzZ3?oc=5",
+      "date": "2023-08-30T15:22:35+00:00",
+      "source": "Festas e Romarias em Portugal",
+      "category": "Evento",
+      "location": "Mouçós, Senhora da Pena",
       "relevance": "Correspondência textual local",
       "query": "\"Senhora da Pena\" Mouçós"
     },
@@ -1392,10 +1404,15 @@
     }
   ],
   "stats": {
-    "total": 83,
+    "total": 84,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 0
+    "failed_queries": 1
   },
-  "failures": []
+  "failures": [
+    {
+      "query": "\"Coro Misto de Mouçós\"",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
