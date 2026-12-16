@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:58:57.967748+00:00",
+  "updated_at": "2026-12-16T05:53:27.368963+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -35,7 +35,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Lamares\" Vila Real freguesia"
+      "query": "\"Mouçós\" associação OR coletividade OR grupo"
     },
     {
       "id": "5881869e3e9982f8",
@@ -269,7 +269,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Lamares\" Vila Real freguesia"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "9285fb9b1d6a8fb6",
@@ -401,7 +401,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Lamares\" Vila Real freguesia"
+      "query": "\"Bouça\" \"Mouçós\" Vila Real"
     },
     {
       "id": "bf7fd3a692797c89",
@@ -461,7 +461,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Lamares\" Vila Real freguesia"
+      "query": "\"Mouçós\" junta OR freguesia OR obras"
     },
     {
       "id": "68260cd0121eff55",
@@ -747,7 +747,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Lamares\" Vila Real freguesia"
+      "query": "\"Mouçós\" junta OR freguesia OR obras"
     },
     {
       "id": "005ced1ad7170546",
@@ -901,6 +901,18 @@
       "id": "ef3634bf1c1f2614",
       "title": "Tempo em Mouçós. Previsão para 14 dias - Meteored Portugal",
       "summary": "Tempo em Mouçós. Previsão para 14 dias Meteored Portugal",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kSVlyU1VqM0JzN3JJZURUcGdLMEdub05oZ2VvVVdwVWtHcDZxbUR2NHhDaDVFS1pjZHBIRmExVEYzbEZfMXc?oc=5",
+      "date": "2017-02-11T00:10:40+00:00",
+      "source": "Meteored Portugal",
+      "category": "Notícia",
+      "location": "Mouçós",
+      "relevance": "Correspondência textual local",
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+    },
+    {
+      "id": "cca01d3e6c19e885",
+      "title": "Tempo em Mouçós. Previsão para 14 dias - Meteored Portugal - Meteored Portugal",
+      "summary": "Tempo em Mouçós. Previsão para 14 dias - Meteored Portugal Meteored Portugal",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kSVlyU1VqM0JzN3JJZURUcGdLMEdub05oZ2VvVVdwVWtHcDZxbUR2NHhDaDVFS1pjZHBIRmExVEYzbEZfMXc?oc=5",
       "date": "2017-02-11T00:10:40+00:00",
       "source": "Meteored Portugal",
@@ -1380,10 +1392,31 @@
     }
   ],
   "stats": {
-    "total": 82,
+    "total": 83,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 0
+    "failed_queries": 5
   },
-  "failures": []
+  "failures": [
+    {
+      "query": "\"Abobeleira\" Vila Real",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Sanguinhedo\" Vila Real",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Lage\" \"Mouçós\" Vila Real",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Varge\" \"Mouçós\" Vila Real",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Lamares\" Vila Real freguesia",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
