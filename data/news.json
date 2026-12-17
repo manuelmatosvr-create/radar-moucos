@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:55:16.113694+00:00",
+  "updated_at": "2026-12-17T21:10:40.664934+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -269,7 +269,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Lamares\" Vila Real freguesia"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "9285fb9b1d6a8fb6",
