@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:26:10.278957+00:00",
+  "updated_at": "2026-12-17T03:31:02.627947+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -919,7 +919,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Moucos\" Vila Real"
     },
     {
       "id": "cca01d3e6c19e885",
@@ -1407,11 +1407,15 @@
     "total": 84,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 1
+    "failed_queries": 2
   },
   "failures": [
     {
       "query": "\"Coro Misto de Mouçós\"",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Amigos de Mouçós pela Senhora da Pena\"",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ]
