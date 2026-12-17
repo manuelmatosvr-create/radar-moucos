@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:30:18.592125+00:00",
+  "updated_at": "2026-12-17T16:55:16.113694+00:00",
   "items": [
     {
       "id": "1d9964e2bdb31e55",
@@ -269,7 +269,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "9285fb9b1d6a8fb6",
@@ -747,7 +747,7 @@
       "category": "Evento",
       "location": "Senhora da Pena",
       "relevance": "Correspondência textual local",
-      "query": "\"Abobeleira\" Vila Real"
+      "query": "\"Banda de Música de Sanguinhedo\""
     },
     {
       "id": "a23dd87c40cdf45a",
@@ -1407,16 +1407,7 @@
     "total": 84,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 2
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Banda de Música de Sanguinhedo\"",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Associação Desportiva e Cultural de Sanguinhedo\"",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
