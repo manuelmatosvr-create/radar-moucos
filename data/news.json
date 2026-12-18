@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-17T21:10:40.664934+00:00",
+  "updated_at": "2026-12-18T00:59:15.128150+00:00",
   "items": [
-    {
-      "id": "1d9964e2bdb31e55",
-      "title": "Acidente no IP4 junto ao nó de Mouçós faz três feridos - Diário de Trás-os-Montes",
-      "summary": "Acidente no IP4 junto ao nó de Mouçós faz três feridos Diário de Trás-os-Montes",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcUlab0hFejVRendjaVFSQjQ4NEhGMjBNT1ozb1FodlFIRWZkX1piVHpRZXJEaGZaMjlQU1NwMFJBeXJxcE9PVWtMTktlbjVsTmtXbEdMR19pUW1ZdjZZZVJKQjV2RGR6c19Qc0J2ak5BUXNELUVrcTFvMUFyTjEtLUdDck5FNVNwX1NqUkJFbFQtQ1c1bFlNMzNHa052aS0y?oc=5",
-      "date": "2026-12-03T21:38:57+00:00",
-      "source": "Diário de Trás-os-Montes",
-      "category": "Notícia",
-      "location": "Mouçós",
-      "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" Vila Real"
-    },
     {
       "id": "89c3d120638ad838",
       "title": "Acidente de viação causa 3 feridos em Mouçós - A Voz de Trás-os-Montes",
@@ -20,6 +8,18 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTlBMX0RoU0FKekZzand4V0VoZnZFNm9ZdzRYcWNJczZwVk5OUjVSNThYWUJOdm1ZbGNiVU8xdElnM0JlVFFXMlkwRWI2Nk0tSHdMbnhoNDlodWVZSkY3LTgwQ1ZRZkk2N28tNGVHQ3R6WkxfdTFLTkJka1pveHpoVExmZ2Zvek44V2hRYjJENA?oc=5",
       "date": "2026-12-03T14:16:55+00:00",
       "source": "A Voz de Trás-os-Montes",
+      "category": "Notícia",
+      "location": "Mouçós",
+      "relevance": "Correspondência textual local",
+      "query": "\"Mouçós\" Vila Real"
+    },
+    {
+      "id": "1d9964e2bdb31e55",
+      "title": "Acidente no IP4 junto ao nó de Mouçós faz três feridos - Diário de Trás-os-Montes",
+      "summary": "Acidente no IP4 junto ao nó de Mouçós faz três feridos Diário de Trás-os-Montes",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcUlab0hFejVRendjaVFSQjQ4NEhGMjBNT1ozb1FodlFIRWZkX1piVHpRZXJEaGZaMjlQU1NwMFJBeXJxcE9PVWtMTktlbjVsTmtXbEdMR19pUW1ZdjZZZVJKQjV2RGR6c19Qc0J2ak5BUXNELUVrcTFvMUFyTjEtLUdDck5FNVNwX1NqUkJFbFQtQ1c1bFlNMzNHa052aS0y?oc=5",
+      "date": "2026-12-03T08:00:00+00:00",
+      "source": "Diário de Trás-os-Montes",
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
