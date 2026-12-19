@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:04:16.735737+00:00",
+  "updated_at": "2026-12-19T18:21:43.474257+00:00",
   "items": [
     {
       "id": "89c3d120638ad838",
@@ -580,7 +580,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" Vila Real"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "c4d61b88575f3113",
@@ -1407,7 +1407,16 @@
     "total": 84,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 0
+    "failed_queries": 2
   },
-  "failures": []
+  "failures": [
+    {
+      "query": "\"Sanguinhedo\" Vila Real",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Amigos de Mouçós pela Senhora da Pena\"",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
