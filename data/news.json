@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:21:43.474257+00:00",
+  "updated_at": "2026-12-19T21:40:23.275475+00:00",
   "items": [
     {
       "id": "89c3d120638ad838",
@@ -1407,16 +1407,7 @@
     "total": 84,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 2
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Sanguinhedo\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Amigos de Mouçós pela Senhora da Pena\"",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
