@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:40:03.460922+00:00",
+  "updated_at": "2026-12-19T07:48:37.368397+00:00",
   "items": [
     {
       "id": "89c3d120638ad838",
@@ -919,7 +919,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Moucos\" Vila Real"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "cca01d3e6c19e885",
