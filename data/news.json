@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:51:18.746682+00:00",
+  "updated_at": "2026-12-20T17:43:10.925978+00:00",
   "items": [
     {
       "id": "89c3d120638ad838",
@@ -269,7 +269,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "9285fb9b1d6a8fb6",
@@ -1407,20 +1407,7 @@
     "total": 84,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 3
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Mouçós\" festa OR romaria OR arraial OR evento",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Mouçós\" património OR história OR tradição",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Grupo de Bombos Águias da Lage\"",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
