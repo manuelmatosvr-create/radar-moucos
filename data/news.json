@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:43:06.301932+00:00",
+  "updated_at": "2026-12-21T07:12:19.091970+00:00",
   "items": [
     {
       "id": "89c3d120638ad838",
@@ -44,6 +44,18 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4UWxVQWdtYVVaajJYT2xyZjFPV0tNMERscWY3YVdGUVp1YUZMY0NqenRMLWN5alBDVjdfRnUwcGlzRWUtVmdGaVEtNWR6aVk?oc=5",
       "date": "2026-10-07T05:01:00+00:00",
       "source": "meteored.com.br",
+      "category": "Notícia",
+      "location": "Mouçós",
+      "relevance": "Correspondência textual local",
+      "query": "\"Mouçós\" Vila Real"
+    },
+    {
+      "id": "895317833932c874",
+      "title": "Previsão do tempo Mouçós. 14 dias - Meteored Brasil - tempo.com",
+      "summary": "Previsão do tempo Mouçós. 14 dias - Meteored Brasil tempo.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4UWxVQWdtYVVaajJYT2xyZjFPV0tNMERscWY3YVdGUVp1YUZMY0NqenRMLWN5alBDVjdfRnUwcGlzRWUtVmdGaVEtNWR6aVk?oc=5",
+      "date": "2026-10-07T05:01:00+00:00",
+      "source": "tempo.com",
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
@@ -1404,15 +1416,10 @@
     }
   ],
   "stats": {
-    "total": 84,
+    "total": 85,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 1
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Grupo de Bombos Águias da Lage\"",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
