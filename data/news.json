@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:39:18.184726+00:00",
+  "updated_at": "2026-12-22T20:49:42.163686+00:00",
   "items": [
     {
       "id": "7afde1f8ec6a1146",
@@ -71,7 +71,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Moucos\" Vila Real"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "9a16da58dfd6cc66",
@@ -509,7 +509,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" junta OR freguesia OR obras"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "d989c64faeeb85b1",
@@ -521,7 +521,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" junta OR freguesia OR obras"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "11d29afab0546eab",
@@ -943,7 +943,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Moucos\" Vila Real"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "cca01d3e6c19e885",
@@ -1431,12 +1431,7 @@
     "total": 86,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 1
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Mouçós\" escola OR EB1 OR atividade",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
