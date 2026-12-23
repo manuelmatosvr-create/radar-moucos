@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:49:57.222659+00:00",
+  "updated_at": "2026-12-23T15:45:31.580381+00:00",
   "items": [
     {
       "id": "7afde1f8ec6a1146",
@@ -497,7 +497,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" associação OR coletividade OR grupo"
+      "query": "\"Moucos\" Vila Real"
     },
     {
       "id": "c4522ef5fae29208",
@@ -1431,7 +1431,16 @@
     "total": 86,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 0
+    "failed_queries": 2
   },
-  "failures": []
+  "failures": [
+    {
+      "query": "\"Mouçós\" associação OR coletividade OR grupo",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Mouçós\" junta OR freguesia OR obras",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
