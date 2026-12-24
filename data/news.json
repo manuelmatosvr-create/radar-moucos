@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:25:53.849093+00:00",
+  "updated_at": "2026-12-24T21:29:55.045764+00:00",
   "items": [
     {
       "id": "7afde1f8ec6a1146",
@@ -35,7 +35,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" Vila Real"
+      "query": "\"Mouçós\" associação OR coletividade OR grupo"
     },
     {
       "id": "d19dd84b4a1c2242",
@@ -497,7 +497,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Moucos\" Vila Real"
+      "query": "\"Mouçós\" associação OR coletividade OR grupo"
     },
     {
       "id": "c4522ef5fae29208",
@@ -1431,16 +1431,7 @@
     "total": 86,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 2
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Mouçós\" associação OR coletividade OR grupo",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Lage\" \"Mouçós\" Vila Real",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
