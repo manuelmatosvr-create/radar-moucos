@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:56:18.197108+00:00",
+  "updated_at": "2026-12-25T16:30:45.948922+00:00",
   "items": [
     {
       "id": "7afde1f8ec6a1146",
@@ -425,7 +425,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Bouça\" \"Mouçós\" Vila Real"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "bf7fd3a692797c89",
@@ -783,7 +783,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" junta OR freguesia OR obras"
+      "query": "\"Lamares\" Vila Real freguesia"
     },
     {
       "id": "005ced1ad7170546",
@@ -1431,16 +1431,7 @@
     "total": 86,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 2
+    "failed_queries": 0
   },
-  "failures": [
-    {
-      "query": "\"Lamares\" Vila Real freguesia",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "query": "\"Grupo de Bombos Os Bartolomeus\"",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "failures": []
 }
