@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:34:53.486859+00:00",
+  "updated_at": "2026-12-26T15:16:20.973562+00:00",
   "items": [
     {
       "id": "7afde1f8ec6a1146",
@@ -71,7 +71,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Moucos\" Vila Real"
     },
     {
       "id": "9a16da58dfd6cc66",
@@ -509,7 +509,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Mouçós\" junta OR freguesia OR obras"
     },
     {
       "id": "d989c64faeeb85b1",
@@ -521,7 +521,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Mouçós\" junta OR freguesia OR obras"
     },
     {
       "id": "11d29afab0546eab",
@@ -771,7 +771,7 @@
       "category": "Evento",
       "location": "Senhora da Pena",
       "relevance": "Correspondência textual local",
-      "query": "\"Banda de Música de Sanguinhedo\""
+      "query": "\"Abobeleira\" Vila Real"
     },
     {
       "id": "a23dd87c40cdf45a",
@@ -1431,7 +1431,32 @@
     "total": 86,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 0
+    "failed_queries": 6
   },
-  "failures": []
+  "failures": [
+    {
+      "query": "\"Lage\" \"Mouçós\" Vila Real",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Varge\" \"Mouçós\" Vila Real",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Mouçós\" escola OR EB1 OR atividade",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Banda de Música de Sanguinhedo\"",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Associação Desportiva e Cultural de Sanguinhedo\"",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "\"Grupo de Bombos Os Bartolomeus\"",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
