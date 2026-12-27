@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:00:44.401048+00:00",
+  "updated_at": "2026-12-27T22:09:08.739537+00:00",
   "items": [
     {
       "id": "7afde1f8ec6a1146",
@@ -83,7 +83,7 @@
       "category": "Notícia",
       "location": "Mouçós, Lamares",
       "relevance": "Correspondência textual local",
-      "query": "\"Moucos\" Vila Real"
+      "query": "\"Mouçós\" Vila Real"
     },
     {
       "id": "08b8fb7fcf0ae935",
@@ -485,7 +485,7 @@
       "category": "Evento",
       "location": "Mouçós, Lamares, Senhora da Pena",
       "relevance": "Correspondência textual local",
-      "query": "\"Senhora da Pena\" Mouçós"
+      "query": "\"Varge\" \"Mouçós\" Vila Real"
     },
     {
       "id": "6e5f5061e6771424",
