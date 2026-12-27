@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:04:43.275816+00:00",
+  "updated_at": "2026-12-27T18:00:44.401048+00:00",
   "items": [
     {
       "id": "7afde1f8ec6a1146",
@@ -470,6 +470,18 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdHQtOHctQl9Cd09MOHdSSDgtNXNLR0ZEX0VZLWw0ek9aYkFUbElHNmE2cURGX0RwZ1RqZWdodGZ1N2JYcktLY0tyS2ZjM2VxZGRwYlpJcEFPWDdWc1dpS3laYzJ4U0lmUm51LVlnSkdmNE1ZeE8xQmZ0cnB2TFYydVNnSlIxZ09MSmRHWU16WXFJTnFHbUE0b3JUNkpfRzlkMFNmT3NUZEE1VVR4eWFSY24zdTFaOVhiZDFIY0FaUWp6RHc?oc=5",
       "date": "2025-09-12T07:00:00+00:00",
       "source": "SAPO",
+      "category": "Evento",
+      "location": "Mouçós, Lamares, Senhora da Pena",
+      "relevance": "Correspondência textual local",
+      "query": "\"Senhora da Pena\" Mouçós"
+    },
+    {
+      "id": "9be2281d4eedd974",
+      "title": "Romaria da Senhora da Pena regressa de 12 a 15 de setembro a Mouçós e Lamares - sapo.pt",
+      "summary": "Romaria da Senhora da Pena regressa de 12 a 15 de setembro a Mouçós e Lamares sapo.pt",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdHQtOHctQl9Cd09MOHdSSDgtNXNLR0ZEX0VZLWw0ek9aYkFUbElHNmE2cURGX0RwZ1RqZWdodGZ1N2JYcktLY0tyS2ZjM2VxZGRwYlpJcEFPWDdWc1dpS3laYzJ4U0lmUm51LVlnSkdmNE1ZeE8xQmZ0cnB2TFYydVNnSlIxZ09MSmRHWU16WXFJTnFHbUE0b3JUNkpfRzlkMFNmT3NUZEE1VVR4eWFSY24zdTFaOVhiZDFIY0FaUWp6RHc?oc=5",
+      "date": "2025-09-12T07:00:00+00:00",
+      "source": "sapo.pt",
       "category": "Evento",
       "location": "Mouçós, Lamares, Senhora da Pena",
       "relevance": "Correspondência textual local",
@@ -1440,7 +1452,7 @@
     }
   ],
   "stats": {
-    "total": 87,
+    "total": 88,
     "archived_for_review": 37,
     "queries": 23,
     "failed_queries": 0
