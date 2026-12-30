@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:27:54.211283+00:00",
+  "updated_at": "2026-12-30T01:35:30.771035+00:00",
   "items": [
     {
       "id": "7afde1f8ec6a1146",
@@ -1455,7 +1455,12 @@
     "total": 88,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 0
+    "failed_queries": 1
   },
-  "failures": []
+  "failures": [
+    {
+      "query": "\"Sanguinhedo\" Vila Real",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
