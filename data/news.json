@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:39:36.246148+00:00",
+  "updated_at": "2026-12-30T16:58:04.463710+00:00",
   "items": [
     {
       "id": "7afde1f8ec6a1146",
@@ -545,7 +545,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Mouçós\" escola OR EB1 OR atividade"
+      "query": "\"Mouçós\" junta OR freguesia OR obras"
     },
     {
       "id": "11d29afab0546eab",
@@ -967,7 +967,7 @@
       "category": "Notícia",
       "location": "Mouçós",
       "relevance": "Correspondência textual local",
-      "query": "\"Moucos\" Vila Real"
+      "query": "\"Mouçós\" escola OR EB1 OR atividade"
     },
     {
       "id": "cca01d3e6c19e885",
