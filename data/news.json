@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:40:25.698303+00:00",
+  "updated_at": "2026-12-31T12:11:56.890356+00:00",
   "items": [
     {
       "id": "7afde1f8ec6a1146",
@@ -1455,7 +1455,12 @@
     "total": 88,
     "archived_for_review": 37,
     "queries": 23,
-    "failed_queries": 0
+    "failed_queries": 1
   },
-  "failures": []
+  "failures": [
+    {
+      "query": "\"Grupo de Bombos Os Bartolomeus\"",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
